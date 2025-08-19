@@ -42,24 +42,24 @@ configured for the queue will be applied, and then the next song in
 the music queue will start playing.
 
 __Play / Pause__:
-[[images/player . b-playpause-A.png|b-pp]])
+([[images/player . b-playpause-A.png|b-pp]])
 Starts playing a song or pauses the song if it is playing.  If a song
 is paused when it has already started the fade out, the pause at end
 toggle is turned on, and the song will finish playing.
 
 __Toggle Repeat__:
-[[images/player . b-repeat-A.png|b-rep]])
+([[images/player . b-repeat-A.png|b-rep]])
 Toggles the repeat status.  The repeat symbol will display to the left
 of the dance / artist / title display.  When repeat is on, the song
 will not be removed from the player when it reaches the end and will
 be re-played.
 
 __Return to Beginning of Song__:
-[[images/player . b-beginsong-A.png|b-begin]])
+([[images/player . b-beginsong-A.png|b-begin]])
 Re-starts the song from the beginning and sets the song position to 0:00.
 
 __Next Song__:
-[[images/player . b-nextsong-A.png|b-nextsong]])
+([[images/player . b-nextsong-A.png|b-nextsong]])
 Immediately skips to the next song in the queue.  There is no fade out
 and no gap applied.  If repeat is on for the song, it is turned off.
 If the player is currently playing, the next song will start playing.
@@ -72,7 +72,7 @@ __Speed__: Adjusts the speed of the currently playing song. The
 speed will reset when the next song starts playing.
 
 If the _Show&nbsp;Speed&nbsp;Reset_ setting (See
-[Configure&nbsp;/&nbsp;Player]Configuration . Player)) is on, a
+[Configure&nbsp;/&nbsp;Player](Configuration . Player)) is on, a
 _100%_ button is displayed next to the speed selection.  The _100%_
 button will reset the speed to 100%.
 
@@ -83,7 +83,7 @@ can be adjusted to change the current position of the song.
 
 __Volume__: Sets the playback volume.
 <br>__References:__
-<br>__Default&nbsp;Volume__ in [Configuration&nbsp;/&nbsp;Player]Configuration . Player)
+<br>__Default&nbsp;Volume__ in [Configuration&nbsp;/&nbsp;Player](Configuration . Player)
 
 ##### Music Queue Controls
 
@@ -91,22 +91,22 @@ __Volume__: Sets the playback volume.
 [[images/en/Player/player-music-q-q-playlist-A.png|player-music-q-q-playlist]]
 
 __Move to Top__:
-[[images/MoveToTopButton . B.png|move-to-top]])
+([[images/MoveToTopButton . B.png|move-to-top]])
 Moves the selected song to the top of the queue.
 
 __Move Up__:
-[[images/UpButton . B.png|move-up]])
+([[images/UpButton . B.png|move-up]])
 Moves the selected song up in the queue.  If the first song in the
 queue is selected and the player is stopped, the move up button will
 move the selected song into the ready to play position and move the
 ready to play song to the first position in the queue.
 
 __Move Down__:
-[[images/DownButton . B.png|move-up]])
+([[images/DownButton . B.png|move-up]])
 Moves the selected song down in the queue.
 
 __Toggle Pause__:
-[[images/TogglePauseButton . A.png|move-up]])
+([[images/TogglePauseButton . A.png|move-up]])
 Toggles the pause indicator for the selected song.  When the selected
 song is played, the pause at end toggle switch will be turned on, and
 the player will stop when it finishes.
@@ -114,7 +114,7 @@ the player will stop when it finishes.
 [[images/en/Player/player-toggle-pause-A.png|player-toggle-pause]]
 
 __Remove__:
-[[images/RemoveSongButton . B.png|move-up]])
+([[images/RemoveSongButton . B.png|move-up]])
 Removes the selected song from the queue.
 
 __Clear Queue__:
@@ -139,12 +139,12 @@ used to select the songs.
 Select the _Request_ tab to view the song selection listing.  The
 dance drop-down may be used to quickly change which dance is
 displayed.  The filter button
-[[images/FilterSongsButton . A.png|Filter&nbsp;Songs]])
+([[images/FilterSongsButton . A.png|Filter&nbsp;Songs]])
 will start a dialog where the filters can be chosen to limit which
 songs are displayed in the listing.
 <br>__References:__
-<br>[Configuration&nbsp;/&nbsp;Dialogs]Configuration . Dialogs)
-<br>[Subjects&nbsp;/&nbsp;Filter&nbsp;Dialog]Subjects . Filter%20Dialog)
+<br>[Configuration&nbsp;/&nbsp;Dialogs](Configuration . Dialogs)
+<br>[Subjects&nbsp;/&nbsp;Filter&nbsp;Dialog](Subjects . Filter%20Dialog)
 
 Select a song and select the __Queue__ button to add a song to the music
 queue.  The selected song will be added after the currently selected
@@ -161,7 +161,7 @@ dance and marquee display may be changed. After setting the song
 information, select the __Queue__ button to add the song to the music
 queue.
 <br>__References:__
-<br>[Player / Playing a Song not in the Database]Player . External%20Request)
+<br>[Player / Playing a Song not in the Database](Player . External%20Request)
 
 When an audio file is dragged from the file manager and dropped in
 a music queue, the external request dialog is started.
@@ -173,12 +173,12 @@ _Quick&nbsp;Edit_ dialog enables making changes to the song from the
 player for speed&nbsp;adjustment, volume&nbsp;adjustment,
 dance&nbsp;rating, dance&nbsp;level and favorite selection.
 <br>
-See: [Quick Edit]Subjects . Quick%20Edit)
+See: [Quick Edit](Subjects . Quick%20Edit)
 
 __Actions&nbsp;/&nbsp;Reload__: Reloads the music queues, the
 history queue and the current song from the last saved state.
 <br>
-See: [Player&nbsp;/&nbsp;Reload]Player . Reload)
+See: [Player&nbsp;/&nbsp;Reload](Player . Reload)
 
 ##### Marquee Menu
 
@@ -218,16 +218,16 @@ exported files.
 [[images/en/Player/player-options-menu-C.png|player-options-menu]]
 
 __Options / Show Extra Queues__: Displays all music queues that are configured
-[Configure&nbsp;/&nbsp;Music%20Queues](Configuration . Music%20Queues)) to be displayed.
+([Configure&nbsp;/&nbsp;Music%20Queues](Configuration . Music%20Queues)) to be displayed.
 
 __Options / Switch Queue When Empty__: When selected and all the songs in a
 queue have been played, the player will check for another queue that
 has songs queued and start playing songs from it.
 
 <br>__References:__
-<br>[Configuration / Player]Configuration . Player)
-<br>[Configuration / Music Queues]Configuration . Music%20Queues)
-<br>[Configuration / Marquee]Configuration . Marquee)
+<br>[Configuration / Player](Configuration . Player)
+<br>[Configuration / Music Queues](Configuration . Music%20Queues)
+<br>[Configuration / Marquee](Configuration . Marquee)
 
 [Wiki Home](Home)
-<br>_Updated 2025 . 06-19 09:08:27; BDJ4 version 4.15.1)_
+<br>_(Updated 2025 . 06-19 09:08:27; BDJ4 version 4.15.1)_
