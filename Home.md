@@ -1,0 +1,161 @@
+<div markdown style="float: left; margin-right: 20px;">
+
+<div markdown style="margin-right: 20px; text-align: center;">
+[[images/bdj4_icon.png|BDJ4 Icon]]
+</div>
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+### BallroomDJ 4
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+[Features](en-Features)
+<br>[Getting Help](en-Getting%20Help)
+<br>[Submitting Bug Reports](en-Submitting%20Bugs)
+<br>[Differences between BallroomDJ 3 and BallroomDJ 4](en-Differences)
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+[Contributing to BDJ4 Development](en-Contributing)
+<br>[Translations](en-Translations)
+<br>[About](en-About)
+<br>[About this Wiki](en-AboutWiki)
+
+</div>
+
+<div markdown style="clear: both;"></div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+### Change Log
+[Change Log](en-Change%20Log)
+<br>[Known Issues](en-Known%20Issues)
+
+### Installation
+[Installing on Linux](en-Install-Linux)
+<br>[Installing on MacOS](en-Install-MacOS)
+<br>[Installing on Windows](en-Install-Windows)
+
+[Getting Started with BDJ4](en-Install-Getting%20Started)
+<br>[Overview of BDJ4](en-Install-Overview)
+
+[Setting up Windows for DJ Work](en-Install-Setting%20Up%20Windows)
+
+[Installing BDJ4 in Other Locales](en-Install-Locales)
+<br>[Converting BallroomDJ 3](en-Install-Converting%20BDJ3)
+
+[BDJ4 Maintenance](en-Install-Maintenance)
+
+[Uninstalling BDJ4](en-Install-Uninstall)
+
+### Starter
+[Starter](en-Starter-Starter)
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+### Configuration
+[General](en-Configuration-General)
+<br>[Player](en-Configuration-Player)
+<br>[Music Queues](en-Configuration-Music%20Queues)
+<br>[Marquee](en-Configuration-Marquee)
+<br>[User Interface](en-Configuration-User%20Interface)
+<br>[Display Settings](en-Configuration-Display%20Settings)
+<br>[Dialogs](en-Configuration-Dialogs)
+<br>[Organization](en-Configuration-Organization)
+<br>[Edit Dances](en-Configuration-Edit%20Dances)
+<br>[Edit Ratings](en-Configuration-Edit%20Ratings)
+<br>[Edit Status](en-Configuration-Edit%20Status)
+<br>[Edit Levels](en-Configuration-Edit%20Levels)
+<br>[Edit Genres](en-Configuration-Edit%20Genres)
+<br>[iTunes](en-Configuration-iTunes)
+<br>[Audio Sources](en-Configuration-Audio%20Sources)
+<br>[Mobile Remote Control](en-Configuration-Mobile%20Remote%20Control)
+<br>[Mobile Marquee](en-Configuration-Mobile%20Marquee)
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+### Management
+[Edit Song Lists](en-Management-Edit%20Song%20Lists)
+<br>[Edit Sequences](en-Management-Edit%20Sequences)
+<br>[Playlist Management](en-Management-Playlist%20Management)
+<br>[Music Manager](en-Management-Music%20Manager)
+<br>[Song Editor](en-Management-Song%20Editor)
+<br>[Audio Identification](en-Management-Audio%20Identification)
+<br>[Update Database](en-Management-Update%20Database)
+
+### Player
+[Player](en-Player-Player)
+<br>[Playing a Song not in the Database](en-Player-External%20Request)
+<br>[Marquee](en-Player-Marquee)
+<br>[Reload](en-Player-Reload)
+
+</div>
+
+<div markdown style="float: left; margin-right: 20px;">
+
+### Subjects
+* __Administration__
+    * [Adding Songs to the Database](en-Subjects-Adding%20Songs)
+    * [Changing the Name of a Dance](en-Subjects-Changing%20Dance%20Name)
+    * [Moving BDJ4 to a new Computer](en-Subjects-Moving)
+    * [Export to BDJ4 / Import from BDJ4](en-Subjects-Export%20Import%20BDJ4)
+* __Advanced Setup__
+    * [Alternate Folders](en-Subjects-Alternate%20Folders)
+    * [BDJ4 Audio Client](en-Subjects-Audio%20Client)
+    * [BDJ4 Audio Server](en-Subjects-Audio%20Server)
+    * [Profiles](en-Subjects-Profiles)
+    * [Keyboard Shortcuts](en-Subjects-Keyboard%20Shortcuts)
+    * [Manual Configuration Items](en-Subjects-Manual%20Configuration)
+* __Audio File Management__
+    * [Organizing Music](en-Subjects-Organizing%20Music)
+    * [Removing Songs](en-Subjects-Removing%20Songs)
+* __Editing__
+    * [Batch Editing](en-Subjects-Batch%20Editing)
+    * [BPM &amp; MPM](en-Subjects-BPM-MPM)
+    * [Quick Edit](en-Subjects-Quick%20Edit)
+* __Filtering Songs__
+    * [Filter Dialog](en-Subjects-Filter%20Dialog)
+* __Playback__
+    * [Announcements](en-Subjects-Announcements)
+* __Playback Controls__
+    * [Music Queues](en-Subjects-Music%20Queues)
+    * [Playback Controls](en-Subjects-Playback%20Controls)
+* __Playlists__
+    * [Song Lists](en-Subjects-Song%20Lists)
+    * [Sequenced Playlists](en-Subjects-Sequenced%20Playlists)
+    * [Automatic Playlists](en-Subjects-Automatic%20Playlists)
+    * [Create a Song List from a Playlist](en-Subjects-Create%20Song%20List)
+    * [Dance Selection](en-Subjects-Dance%20Selection)
+    * [Song Selection](en-Subjects-Song%20Selection)
+* __Podcasts__
+    * [Podcasts](en-Subjects-Podcasts)
+* __Song Management__
+    * [Classical Music](en-Subjects-Classical)
+    * [Favorites](en-Subjects-Favorites)
+    * [Grouping](en-Subjects-Grouping)
+    * [Keyword](en-Subjects-Keyword)
+    * [Same Song Marks](en-Subjects-Same%20Song%20Marks)
+
+### How To
+[Line Dances (Marquee Display)](en-HowTo-Linedance)
+<br>[Playing a Mixer](en-HowTo-Playing%20a%20Mixer)
+<br>[Running a Showcase](en-HowTo-Running%20a%20Showcase)
+
+</div>
+
+<div markdown style="clear: both;"></div>
+
+<small>[Developer Notes](Development-Developer%20Notes)</small>
+
+<br>_(Updated 2025-08-09 15:44:34; BDJ4 version 4.15.5)_
