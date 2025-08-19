@@ -1,40 +1,40 @@
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
-<div markdown="1" style="margin-right: 20px; text-align: center;">
+<span markdown="1" style="display:inline; margin-right: 20px; text-align: center;">
 
 [[images/bdj4_icon.png|BDJ4 Icon]]
 
-</div>
+</span>
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### BallroomDJ 4
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 [Features](en-Features)
 <br>[Getting Help](en-Getting%20Help)
 <br>[Submitting Bug Reports](en-Submitting%20Bugs)
 <br>[Differences between BallroomDJ 3 and BallroomDJ 4](en-Differences)
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 [Contributing to BDJ4 Development](en-Contributing)
 <br>[Translations](en-Translations)
 <br>[About](en-About)
 <br>[About this Wiki](en-AboutWiki)
 
-</div>
+</span>
 
-<div markdown="1" style="clear: both;"></div>
+<span markdown="1" style="display:inline; clear: both;"></span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Change Log
 [Change Log](en-Change%20Log)
@@ -60,9 +60,9 @@
 ### Starter
 [Starter](en-Starter-Starter)
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Configuration
 [General](en-Configuration-General)
@@ -83,9 +83,9 @@
 <br>[Mobile Remote Control](en-Configuration-Mobile%20Remote%20Control)
 <br>[Mobile Marquee](en-Configuration-Mobile%20Marquee)
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Management
 [Edit Song Lists](en-Management-Edit%20Song%20Lists)
@@ -102,9 +102,9 @@
 <br>[Marquee](en-Player-Marquee)
 <br>[Reload](en-Player-Reload)
 
-</div>
+</span>
 
-<div markdown="1" style="float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Subjects
 * __Administration__
@@ -154,9 +154,9 @@
 <br>[Playing a Mixer](en-HowTo-Playing%20a%20Mixer)
 <br>[Running a Showcase](en-HowTo-Running%20a%20Showcase)
 
-</div>
+</span>
 
-<div markdown="1" style="clear: both;"></div>
+<span markdown="1" style="display:inline; clear: both;"></span>
 
 <small>[Developer Notes](Development-Developer%20Notes)</small>
 
