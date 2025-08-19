@@ -1,18 +1,18 @@
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
-<div markdown style="margin-right: 20px; text-align: center;">
+<div markdown="1" style="margin-right: 20px; text-align: center;">
 [[images/bdj4_icon.png|BDJ4 Icon]]
 </div>
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 ### BallroomDJ 4
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 [Features](en-Features)
 <br>[Getting Help](en-Getting%20Help)
@@ -21,7 +21,7 @@
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 [Contributing to BDJ4 Development](en-Contributing)
 <br>[Translations](en-Translations)
@@ -30,9 +30,9 @@
 
 </div>
 
-<div markdown style="clear: both;"></div>
+<div markdown="1" style="clear: both;"></div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 ### Change Log
 [Change Log](en-Change%20Log)
@@ -60,7 +60,7 @@
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 ### Configuration
 [General](en-Configuration-General)
@@ -83,7 +83,7 @@
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 ### Management
 [Edit Song Lists](en-Management-Edit%20Song%20Lists)
@@ -102,7 +102,7 @@
 
 </div>
 
-<div markdown style="float: left; margin-right: 20px;">
+<div markdown="1" style="float: left; margin-right: 20px;">
 
 ### Subjects
 * __Administration__
@@ -154,7 +154,7 @@
 
 </div>
 
-<div markdown style="clear: both;"></div>
+<div markdown="1" style="clear: both;"></div>
 
 <small>[Developer Notes](Development-Developer%20Notes)</small>
 
