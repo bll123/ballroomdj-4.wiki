@@ -1,18 +1,18 @@
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
-<span markdown="1" style="display:inline-block; margin-right: 20px; text-align: center;">
+<span markdown="1" style="display:inline; margin-right: 20px; text-align: center;">
 [[images/bdj4_icon.png|BDJ4 Icon]]
 </span>
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### BallroomDJ 4
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 [Features](en-Features)
 <br>[Getting Help](en-Getting%20Help)
@@ -21,7 +21,7 @@
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 [Contributing to BDJ4 Development](en-Contributing)
 <br>[Translations](en-Translations)
@@ -32,7 +32,7 @@
 
 <span markdown="1" style="display:inline-block; clear: both;"></span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Change Log
 [Change Log](en-Change%20Log)
@@ -60,7 +60,7 @@
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Configuration
 [General](en-Configuration-General)
@@ -83,7 +83,7 @@
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Management
 [Edit Song Lists](en-Management-Edit%20Song%20Lists)
@@ -102,7 +102,7 @@
 
 </span>
 
-<span markdown="1" style="display:inline-block; float: left; margin-right: 20px;">
+<span markdown="1" style="display:inline; float: left; margin-right: 20px;">
 
 ### Subjects
 * __Administration__
