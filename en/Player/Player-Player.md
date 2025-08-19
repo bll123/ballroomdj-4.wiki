@@ -144,7 +144,7 @@ will start a dialog where the filters can be chosen to limit which
 songs are displayed in the listing.
 <br>__References:__
 <br>[Configuration&nbsp;/&nbsp;Dialogs](Configuration-Dialogs)
-<br>[Subjects&nbsp;/&nbsp;Filter&nbsp;Dialog](Subjects-Filter Dialog)
+<br>[Subjects&nbsp;/&nbsp;Filter&nbsp;Dialog](Subjects-Filter%20Dialog)
 
 Select a song and select the __Queue__ button to add a song to the music
 queue.  The selected song will be added after the currently selected
@@ -161,7 +161,7 @@ dance and marquee display may be changed. After setting the song
 information, select the __Queue__ button to add the song to the music
 queue.
 <br>__References:__
-<br>[Player / Playing a Song not in the Database](Player-External Request)
+<br>[Player / Playing a Song not in the Database](Player-External%20Request)
 
 When an audio file is dragged from the file manager and dropped in
 a music queue, the external request dialog is started.
@@ -173,7 +173,7 @@ _Quick&nbsp;Edit_ dialog enables making changes to the song from the
 player for speed&nbsp;adjustment, volume&nbsp;adjustment,
 dance&nbsp;rating, dance&nbsp;level and favorite selection.
 <br>
-See: [Quick Edit](Subjects-Quick Edit)
+See: [Quick Edit](Subjects-Quick%20Edit)
 
 __Actions&nbsp;/&nbsp;Reload__: Reloads the music queues, the
 history queue and the current song from the last saved state.
@@ -218,7 +218,7 @@ exported files.
 [[images/en/Player/player-options-menu-C.png|player-options-menu]]
 
 __Options / Show Extra Queues__: Displays all music queues that are configured
-([Configure&nbsp;/&nbsp;Music Queues](Configuration-Music Queues)) to be displayed.
+([Configure&nbsp;/&nbsp;Music%20Queues](Configuration-Music%20Queues)) to be displayed.
 
 __Options / Switch Queue When Empty__: When selected and all the songs in a
 queue have been played, the player will check for another queue that
@@ -226,7 +226,7 @@ has songs queued and start playing songs from it.
 
 <br>__References:__
 <br>[Configuration / Player](Configuration-Player)
-<br>[Configuration / Music Queues](Configuration-Music Queues)
+<br>[Configuration / Music Queues](Configuration-Music%20Queues)
 <br>[Configuration / Marquee](Configuration-Marquee)
 
 [Wiki Home](Home)
