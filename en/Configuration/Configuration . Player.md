@@ -48,4 +48,4 @@ _ISO_ format is _Day-of-the-week YYYY-MM-DD HH:MM_.
 [[images/en/Configuration/Player-Speed-Reset-B.png|player-speed-reset]]
 
 [Wiki Home](Home)
-<br>_(Updated 2025-06-19 09:59:38; BDJ4 version 4.15.1)_
+<br>_Updated 2025 . 06-19 09:59:38; BDJ4 version 4.15.1)_
