@@ -1,0 +1,53 @@
+[Wiki Home](Home)
+
+
+
+## Uninstalling BallroomDJ 4
+
+##### Mac OS
+
+Download the macos-uninstall-bdj4-v7.sh script from sourceforge.
+
+[BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
+
+Open a terminal (Finder / Go / Utilities / Terminal) and run
+this script using the following command.
+
+    :::bash
+    cd Downloads
+    bash macos-uninstall-bdj4-v7.sh
+
+This script performs the following actions.  The script will ask for
+confirmation before performing each action.
+
+* Removes the $HOME/Applications/BDJ4.app folder (BallroomDJ 4 application).
+* Removes the $HOME/Library/Application Support/BDJ4 folder (BallroomDJ 4 data).
+* Removes the MacPorts installation.
+
+##### Windows
+
+Download the win-uninstall-bdj4-v5.bat script from sourceforge.
+
+[BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
+
+Run the win-uninstall-bdj4-v5.bat script.
+
+e.g. Using cmd.exe:
+
+    cd Downloads
+    .\win-uninstall-bdj4-v5.bat
+
+##### Linux
+
+Download the linux-uninstall-bdj4-v4.sh script from sourceforge.
+
+[BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
+
+Open a terminal and run this script using the following command.
+
+    :::bash
+    cd Downloads
+    bash linux-uninstall-bdj4-v4.sh
+
+[Wiki Home](Home)
+<br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_

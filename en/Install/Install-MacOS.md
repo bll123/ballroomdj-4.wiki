@@ -1,0 +1,114 @@
+[Wiki Home](Home)
+
+
+
+## Installing BallroomDJ 4 on MacOS
+
+Supported Platforms as of 2024-4-17: Big Sur, Monterey, Ventura,
+Sonoma, Sequoia.
+<br>If you want an earlier version supported, please
+[let&nbsp;me&nbsp;know](Getting%20Help)
+
+##### Updating BallroomDJ 4 : Make a Backup
+
+Be sure to exit BallroomDJ&nbsp;4 before creating a backup or updating the
+software.
+
+If you are updating BallroomDJ&nbsp;4 to a new version, be sure to create a
+backup of your BDJ4 installation.  On MacOS make a copy of the
+$HOME/Applications/BDJ4.app folder and the
+$HOME/Library/Application&nbsp;Support/BDJ4 folder.  If you use
+MacOS's time machine, have it do a backup before you proceed.
+
+##### Internet Connection
+
+An internet connection is required the first time BallroomDJ&nbsp;4 is
+installed.  There are requisite packages (VLC) that need to be
+installed from the internet, and the pre-install script requires an
+internet connection.
+
+If the pre-install script has already been run, and VLC is already
+installed, no internet connection is required.
+
+##### Install the Requisite Software
+
+If a pre-install script before version 18 was run, you must re-run
+this script.
+
+This step only needs to be run once, not for every installation or
+update.  An internet connection is required to run this script.
+
+Download the macos-pre-install-macports-v22.sh script from sourceforge.
+
+[BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
+
+Open a terminal (Finder / Go / Utilities / Terminal) and run this
+script using the following command. This may take a very long time to
+finish. You may be required to enter your administrative password more
+than once during the installation process.
+
+    cd Downloads
+    bash macos-pre-install-macports-v22.sh
+
+This script performs the following actions:
+
+* Installs the required software used by BallroomDJ 4.
+
+Note that this process can be very slow for new releases of MacOS.
+
+##### Install BallroomDJ 4
+
+Download the MacOS installer from sourceforge.
+Be sure to select the correct architecture (Intel or Apple Silicon).
+
+[BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
+
+Also download the macos-run-install-v4.sh script from sourceforge.
+This script will set up and open the downloaded install package.
+
+Make sure to exit BDJ4 if it is already started.
+
+Open a terminal (Finder / Go / Utilities / Terminal) and run
+this script using the following command:
+
+    cd Downloads
+    bash macos-run-install-v4.sh
+
+Choose the folder in which to install BallroomDJ&nbsp;4.  The
+$HOME/Applications/BDJ4.app folder will be pre-selected for you.
+
+The __Re-Install__ checkbox is only used if you want to completely
+reset all of the BDJ4 data files.  Any changes you have made within
+BDJ4 will be lost if a re-install is done.
+
+If you want to convert a BallroomDJ&nbsp;3 installation, select the
+BallroomDJ&nbsp;3 folder ($HOME/Library/Application Support/BallroomDJ) and
+select the __Convert&nbsp;BallroomDJ&nbsp;3__ checkbox.
+
+After you have selected the installation folder, select the
+__Install__ or __Upgrade__ button and wait for the
+__Installation&nbsp;Completed__ message.
+
+[[images/en/Install/MacOS-Installer-D.png|BallroomDJ 4 Installer on MacOS]]
+
+If VLC is not already installed on your computer, the installation
+process will download and start the VLC installation.  Drag the VLC.app
+icon to the Applications Folder icon.
+
+[[images/en/Install/MacOS-Install-VLC.png|VLC Installation on MacOS]]
+
+##### Getting Help
+
+If you need help getting started, understanding how something in BDJ4
+functions, or want to learn how to accomplish a particular goal in
+BDJ4, use one of the methods in
+[Getting&nbsp;Help](Getting%20Help).
+
+##### Getting Started with BDJ4
+
+Visit the
+[Getting&nbsp;Started&nbsp;with&nbsp;BDJ4](Install-Getting%20Started)
+wiki page.
+
+[Wiki Home](Home)
+<br>_(Updated 2025-08-09 15:44:34; BDJ4 version 4.15.5)_

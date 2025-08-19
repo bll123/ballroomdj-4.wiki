@@ -1,0 +1,28 @@
+[Wiki Home](Home)
+
+### About this Wiki
+
+The images shown in the wiki were taken from BDJ4 running on Linux
+using the _Matcha-dark-sea_ theme.  These images may appear different
+than what you see on other operating systems with other user interface
+themes.
+
+If there is a particular subject you want to see covered or a wiki
+page that needs to be improved, please use one of the methods in
+[Getting&nbsp;Help](Getting%20Help) to send a message to the
+development team.
+
+###### Status as of 2024-3
+
+This wiki was started in 2022-12.
+
+Most wiki pages have been written.  Some wiki pages are not very good
+yet -- it may take several rewrites before the wiki pages are fully
+mature.
+
+The images are currently being created using a test setup and are not
+very realistic as the songs are quite short (30 seconds), and the
+names of the songs are names used for testing.
+
+[Wiki Home](Home)
+<br>_(Updated 2024-03-28 05:14:06; BDJ4 version 4.8.0)_

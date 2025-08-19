@@ -1,0 +1,33 @@
+[Wiki Home](Home)
+
+<span style="color:#4559bf;">_The user interface tab has settings for
+how the user interface is displayed._</span>
+
+### Configure : User Interface
+
+After changing the selections for the user interface, BDJ4 must be
+restarted for the changes to take effect.
+
+__Theme__: The theme to use for the user interface.  Mac OS and
+Windows only have a few themes shipped with the installation package.
+Other themes may be installed if desired.
+
+__Font__: The display font used for the main user interface.
+
+__Listing Font__: The font used to display lists of songs in the music
+queues, music manager, requests, and song selection.
+
+__Scale__: The scale of the user interface.  Only needs to be changed
+for 4K or larger displays.
+
+__Accent Color__: The color used for status messages, some entry
+fields, and the color of various images.
+
+__Error Color__: The color used for error messages.
+
+__Song Mark Color__: The color used to mark songs in the song list.
+
+[[images/en/Configuration/UI-E.png|user-interface]]
+
+[Wiki Home](Home)
+<br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_

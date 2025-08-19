@@ -1,0 +1,30 @@
+[Wiki Home](Home)
+
+### Adding Songs to the Database
+
+After you have added new songs to your music collection, the
+BallroomDJ&nbsp;4 database must be updated to include the new songs.
+
+Select __Manage__ from the _Starter_ window, then select the
+[Update&nbsp;Database](Management-Update%20Database) section.
+
+Select _Check&nbsp;for&nbsp;New_ in the __Action__ selection (this is the
+default).  Select the __Start__ button.
+
+BallroomDJ&nbsp;4 will check the music folder for new audio files.
+When processing is complete, a _Complete_ messages will be displayed
+in the processing status box.  The _New&nbsp;Files_ message will indicate
+how many new audio files were added to the database.
+
+[[images/en/Subjects/adding-songs-A.png|adding-songs-A]]
+
+##### Adding Songs in a Separate Folder
+
+If you have audio files that are in a folder separate from your main
+music folder (configured in BDJ4), use the directory chooser button
+with the folder icon to select the alternate location for the
+__Music&nbsp;Folder__ entry. Then start the
+_Check&nbsp;for&nbsp;New_ action.
+
+[Wiki Home](Home)
+<br>_(Updated 2023-12-05 06:20:21; BDJ4 version 4.4.6)_

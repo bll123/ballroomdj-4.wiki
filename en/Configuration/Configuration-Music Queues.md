@@ -1,0 +1,64 @@
+[Wiki Home](Home)
+
+<span style="color:#4559bf;">_The music queue controls configures
+playback for each music queue._</span>
+
+### Configure : Music Queues
+
+__Queue__: Selects which music queue to configure.  The following settings
+apply to the selected music queue.  Five music queues are supported.
+
+__Queue Name__: The name displayed for this music queue.
+
+__Active__: Whether the settings for this music queue are active.
+When off, the settings are inherited from the main music queue.
+
+__Display__: Whether this music queue will be displayed
+when the __Show&nbsp;Extra&nbsp;Queues__ option is turned on in the
+player.
+
+__Start Wait Time__: The amount of time to wait before starting
+playback.  This time is only used when the playback starts after being
+stopped.  Used during practice sessions.
+
+__Fade In Time__: The amount of time used to fade in the
+volume when the song starts playing.  Set to 0.0 for no fade in.
+
+__Fade Out Time__: The amount of time used to fade out the volume when
+song ends.  Set to 0.0 for no fade out.
+
+__Gap__: The amount of time to wait before playing the next song.
+<br>The gap can also be set for a playlist
+([Playlist&nbsp;Management](Management-Playlist%20Management)).
+
+__Maximum Play Time__: The maximum duration a song will play.  This is
+often set anywhere from 2:00 minutes to 3:00 minutes. If your songs
+are already trimmed to the correct length, set to 0:00 to turn off
+entirely.
+<br>The maximum play time can also be set for a playlist
+([Playlist&nbsp;Management](Management-Playlist%20Management)).
+
+__Stop At__: The time when playback stops when using this queue.
+<br>__References:__
+<br>__Stop&nbsp;At__ capabilities in
+[Management&nbsp;/&nbsp;Playlist&nbsp;Management](Management-Playlist%20Management)
+
+__Pause Each Song__: Playback will pause after each song
+is played.  This setting is used for showcases and events.
+
+__Play Announcements__: The dance announcement will be played before
+each song.
+<br>__References:__
+<br>[Configuration / Edit&nbsp;Dances](Configuration-Edit%20Dances)
+
+__Play When Queued__: Songs and playlists will start playing
+immediately when queued.
+
+__Show Extra Queue Buttons__: Show the __Queue&nbsp;Dance__ and
+__Queue&nbsp;5__ buttons.  These buttons are usually used for
+practice and teaching.
+
+[[images/en/Configuration/MusicQueues-D.png|music-queues]]
+
+[Wiki Home](Home)
+<br>_(Updated 2025-06-19 09:08:27; BDJ4 version 4.15.1)_

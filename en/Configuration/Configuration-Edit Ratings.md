@@ -1,0 +1,41 @@
+[Wiki Home](Home)
+
+<span style="color:#4559bf;">_Dance ratings are used in automatic and
+sequenced song selection._</span>
+
+### Configure : Edit Ratings
+
+The _Unrated_ rating may not be removed or moved and is assigned to
+any song without a rating.
+
+The ratings should be ordered from the lowest rating to the highest
+rating.
+
+The __Weight__ is used by the automatic and sequenced song selection to
+adjust which songs are used.  A weight of zero will prevent a song
+with that rating from being selected.  A higher rating weight will
+make a song more likely to play.
+
+Adding a new rating: Select the __Add&nbsp;New__&nbsp;(![Add
+New](https://ballroomdj4.sourceforge.io/wikiimg/AddNewButton-E.png))
+button to add a new rating. Click on the name of the new rating to
+change the name.  Then click on the weight to set the weight.
+
+Use the up and down
+arrows&nbsp;([[images/DownButton-B.png|move-up]])
+to move the rating to its correct position.
+
+Removing a rating: Select the rating and select the
+__Delete__&nbsp;([[images/DeleteButton-E.png|Delete]])
+button.
+
+Modifying a rating: Select the rating, then select the name entry
+field to change the name.   Use the __+__ and __-__ buttons to change
+the weight or select the weight and type in the new weight.
+The _Unrated_ rating may not have its name
+changed.
+
+[[images/en/Configuration/EditRatings-F.png|edit-ratings]]
+
+[Wiki Home](Home)
+<br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_

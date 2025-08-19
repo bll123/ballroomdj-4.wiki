@@ -1,0 +1,42 @@
+[Wiki Home](Home)
+
+<span style="color:#4559bf;">_The marquee can be displayed on a
+monitor or projected on to a screen or wall so that the dancers can
+see the upcoming dances._</span>
+
+### Configure : Marquee
+
+If you do not have a monitor or projector where the marquee can be
+displayed, consider using [Announcements](Subjects-Announcements)
+or using the [Mobile%20Marquee](Configuration-Mobile%20Marquee).
+
+__Show Marquee__: Set to _Off_, _Minimized_ or _Visible_.  The marquee
+starts when the player is started.
+
+__Marquee Theme__: The interface theme used to display the marquee.
+
+__Marquee Font__: The font used for the marquee.  A narrow font works
+best for the marquee.
+
+__Queue Length__: The number of upcoming songs to display on the
+marquee.
+
+__Show Song Information__: If enabled, the song information configured
+in
+[Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configure-Display%20Settings)
+will be displayed on the marquee.  Only three items can be displayed
+in the marquee song information display.
+
+__Background Color__: The background color of the marquee.
+
+__Accent Color__: The color to use for the current dance and countdown
+timer.
+
+__Information Color__: The color for the dance information display.
+
+__Upcoming Dance Color__: The color for the upcoming dances.
+
+[[images/en/Configuration/Marquee-H.png|Marquee]]
+
+[Wiki Home](Home)
+<br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_
