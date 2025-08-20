@@ -16,7 +16,7 @@ _Note that the fields displayed in the
 [Song&nbsp;Editor](Management-Song%20Editor) can be changed in
 [Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configuration-Display%20Settings)._
 
- [[images/en/Subjects/pb-song-editor-B.png|pb-song-editor]] 
+ [[/images/en/Subjects/pb-song-editor-B.png|pb-song-editor]] 
 
 __Song&nbsp;Start__ is used to skip non-danceable or long introductory
 music. _Song&nbsp;Start_ specifies the position to seek to before the

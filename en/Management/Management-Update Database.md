@@ -38,7 +38,7 @@ __Rebuild Database__: Rebuilds the database completely.  Any
 information stored in the database that is not stored in the audio
 file tags will be lost.
 
- [[images/en/Management/UpdateDB-B.png|UpdateDB]] 
+ [[/images/en/Management/UpdateDB-B.png|UpdateDB]] 
 
 The __Music Folder__ will normally be set to the configured music
 folder.  If you want to add an additional music folder to the database

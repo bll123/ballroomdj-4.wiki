@@ -7,7 +7,7 @@ manager song listings can be filtered to display selected songs._</span>
 
 The filter dialog is available in the song selection, request and
 music manager song listings by selecting the filter button
-( [[images/FilterSongsButton-A.png|Filter&nbsp;Songs]] ).
+( [[/images/FilterSongsButton-A.png|Filter&nbsp;Songs]] ).
 
 The following filters are available:
 
@@ -73,9 +73,9 @@ __Playable Status__: Matches any song with a
 [status](Configuration-Edit%20Status) that has the _Play?_ checkbox
 turned on (not displayed in default configuration).
 
- [[images/en/Subjects/filter-norm-B.png|filter-norm]] 
+ [[/images/en/Subjects/filter-norm-B.png|filter-norm]] 
 
- [[images/en/Subjects/filter-pl-B.png|filter-pl]] 
+ [[/images/en/Subjects/filter-pl-B.png|filter-pl]] 
 
 [Wiki Home](Home)
 

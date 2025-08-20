@@ -8,7 +8,7 @@ The starter program is used to start the player, management and
 configuration.  It also has support information, can send support
 messages and can set up alternate folders.
 
- [[images/en/Starter/starter-A.png|starter]] 
+ [[/images/en/Starter/starter-A.png|starter]] 
 
 __Profile__: Select the profile to use.  Once a button is selected,
 the profile can no longer be changed.  Select _Create&nbsp;Profile_ then
@@ -29,7 +29,7 @@ __Exit__: Closes all BDJ4 windows and exits the application.
 
 #### Starter Actions Menu
 
- [[images/en/Starter/starter-menu-A.png|starter-menu]] 
+ [[/images/en/Starter/starter-menu-A.png|starter-menu]] 
 
 The _Actions_ menu has the following selections:
 
@@ -54,7 +54,7 @@ database.  (Linux and Windows only).
 
 #### Support
 
- [[images/en/Starter/starter-support-E.png|starter-support]] 
+ [[/images/en/Starter/starter-support-E.png|starter-support]] 
 
 The support window lists the current installed version of BDJ4 and the
 latest version that is available.
@@ -71,7 +71,7 @@ where a support message can be sent (see below).
 
 #### Support Messages
 
- [[images/en/Starter/starter-support-msg-A.png|starter-support-msg]] 
+ [[/images/en/Starter/starter-support-msg-A.png|starter-support-msg]] 
 
 __E-Mail Address__: Enter your e-mail address so that you can receive
 a reply to your support message.

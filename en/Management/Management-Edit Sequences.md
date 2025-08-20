@@ -15,22 +15,22 @@ The left side of the window has the list of dances to choose from, and
 the right side of the window contains the sequence.
 
 Use the right arrow
-( [[images/RightButton-B.png|right]] ),
+( [[/images/RightButton-B.png|right]] ),
 to add dances to the sequence.
 
 Use the up and down
-arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
+arrows&nbsp;( [[/images/DownButton-B.png|move-up]] )
 to change the order of the sequence.
 
 Use the remove
-button&nbsp;( [[images/DeleteButton-E.png|remove]] )
+button&nbsp;( [[/images/DeleteButton-E.png|remove]] )
 to remove a dance from the sequence.
 
- [[images/en/Management/seq-D.png|seq]] 
+ [[/images/en/Management/seq-D.png|seq]] 
 
 #### Naming the Sequence
 
- [[images/en/Management/seq-name-entry-A.png|seq-name-entry-A]] 
+ [[/images/en/Management/seq-name-entry-A.png|seq-name-entry-A]] 
 
 At the top of the sequence there is an entry box with the sequence
 name.  This defaults to _New&nbsp;Sequence_.  Click in the entry
@@ -49,7 +49,7 @@ _New&nbsp;Sequence_, then enter the new name of the sequence.
 
 #### Edit Menu
 
- [[images/en/Management/seq-edit-menu-B.png|seq-edit-menu]] 
+ [[/images/en/Management/seq-edit-menu-B.png|seq-edit-menu]] 
 
 __Edit&nbsp;/&nbsp;Load__ will open a dialog to select and existing
 sequence.  Select a sequence and then the __Select__ button to load

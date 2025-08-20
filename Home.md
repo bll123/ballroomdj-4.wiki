@@ -1,5 +1,5 @@
 
- [[images/bdj4_icon.png|BDJ4 Icon]] 
+ [[/images/bdj4_icon.png|BDJ4 Icon]] 
 
 
 

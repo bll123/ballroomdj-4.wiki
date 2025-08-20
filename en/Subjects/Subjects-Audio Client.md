@@ -33,7 +33,7 @@ The __Port__ must match what the server has configured.
 
 The __User__ and __Password__ must match what the server has configured.
 
- [[images/en/Subjects/aud-client-conf-A.png|aud-client-conf]] 
+ [[/images/en/Subjects/aud-client-conf-A.png|aud-client-conf]] 
 
 References:
 <br>[Configuration / Audio Sources](Configuration-Audio%20Sources)
@@ -70,7 +70,7 @@ in BDJ4.  The imported songs will be available in the music manager,
 song selection and requests.  The connection to the remote server must
 be available to be able to play the imported songs.
 
- [[images/en/Subjects/aud-client-imp-pl-A.png|aud-client-imp-pl]] 
+ [[/images/en/Subjects/aud-client-imp-pl-A.png|aud-client-imp-pl]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-13 05:09:27; BDJ4 version 4.15.0)_

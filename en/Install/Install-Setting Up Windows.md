@@ -23,7 +23,7 @@ Select the __change__ link next to __Current&nbsp;active&nbsp;hours__.
 Set the start time to 2:00&nbsp;pm and the end time to 1:00&nbsp;am (or the
 hours you prefer).
 
- [[images/en/Install/set-win10-upd-A.png|set-win10-upd]] 
+ [[/images/en/Install/set-win10-upd-A.png|set-win10-upd]] 
 
 ###### Windows 11
 
@@ -35,7 +35,7 @@ Change the __Adjust&nbsp;active&nbsp;hours__ drop-down to __Manual__.
 Set the start time to 2:00&nbsp;pm and the end time to 1:00&nbsp;am (or the
 hours you prefer).
 
- [[images/en/Install/set-win11-upd-A.png|set-win11-upd]] 
+ [[/images/en/Install/set-win11-upd-A.png|set-win11-upd]] 
 
 #### Power Settings
 
@@ -58,7 +58,7 @@ __Notifications&nbsp;&amp;&nbsp;Actions__.
 
 Turn the __Get&nbsp;notifications&nbsp;from&nbsp;apps__ toggle switch off.
 
- [[images/en/Install/set-win10-notify-A.png|set-win10-notify]] 
+ [[/images/en/Install/set-win10-notify-A.png|set-win10-notify]] 
 
 ###### Windows 11
 
@@ -67,7 +67,7 @@ __Notifications__.
 
 Turn the __Notifications__ toggle switch off.
 
- [[images/en/Install/set-win11-notify-A.png|set-win11-notify]] 
+ [[/images/en/Install/set-win11-notify-A.png|set-win11-notify]] 
 
 #### System Sounds
 
@@ -91,7 +91,7 @@ tab in the pop-up window.
 In the __Sound&nbsp;Scheme__ drop-down, select __No&nbsp;Sounds__.
 Select __OK__.
 
- [[images/en/Install/set-win-sound-C.png|set-win-sound]] 
+ [[/images/en/Install/set-win-sound-C.png|set-win-sound]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-02-19 15:05:44; BDJ4 version 4.13.0)_

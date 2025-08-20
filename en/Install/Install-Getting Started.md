@@ -9,7 +9,7 @@
 Start BDJ4.  The window that displays is the _Starter_ window. Select
 the __Configure__ button.
 
- [[images/en/Install/gs-starter-C.png|Starter]] 
+ [[/images/en/Install/gs-starter-C.png|Starter]] 
 
 #### Locale
 
@@ -34,7 +34,7 @@ The first step is to configure the location of your music folder.
 In the configuration window, the _General_ section will be displayed.
 In the _General_ section, the first item is the __Music&nbsp;Folder__.
 
- [[images/en/Install/gs-config-folder-C.png|Configure / General / Music Folder]] 
+ [[/images/en/Install/gs-config-folder-C.png|Configure / General / Music Folder]] 
 
 Use the directory chooser button with the folder icon on the far right
 to choose the location of your music folder.
@@ -51,7 +51,7 @@ audio file tags.
 In the configuration window, select the __Organization__ section from
 the list on the left side of the window.
 
- [[images/en/Install/gs-config-org-C.png|gs-config-org]] 
+ [[/images/en/Install/gs-config-org-C.png|gs-config-org]] 
 
 In the _Organization_ section, the default organization is
 _Dance/Title_.  This is a common organization method that many people
@@ -94,7 +94,7 @@ Close the configuration window.
 
 <!-- appears in configuration/edit dances.txt also -->
 
- [[images/en/Configuration/EditDances-H.png|edit-dances]] 
+ [[/images/en/Configuration/EditDances-H.png|edit-dances]] 
 
 #### Creating the database for the first time
 
@@ -111,7 +111,7 @@ many songs you have, the database rebuild may take a long time.  Wait
 for the database rebuild to finish.  A _Complete_ message will be
 displayed when it is done.
 
- [[images/en/Install/gs-update-db-C.png|gs-update-db]] 
+ [[/images/en/Install/gs-update-db-C.png|gs-update-db]] 
 
 Leave the management window open.
 
@@ -122,7 +122,7 @@ window. Scroll through the list of songs and check to make sure the
 dance is set for each song.  It is OK if some songs are left without
 an assigned dance, but most should have a dance set.
 
- [[images/en/Install/gs-mm-D.png|gs-mm]] 
+ [[/images/en/Install/gs-mm-D.png|gs-mm]] 
 
 If the dance is not set, select the song in the listing, then select
 the _Song&nbsp;Editor_ tab.  Use the dance drop-down selection and
@@ -131,7 +131,7 @@ right of the _Song&nbsp;Editor_ tab.  Switch back to the
 _Music&nbsp;Manager_ tab and check for other songs that need to have
 the dance set.
 
- [[images/en/Install/gs-se-C.png|gs-se]] 
+ [[/images/en/Install/gs-se-C.png|gs-se]] 
 
 Leave the management window open.
 
@@ -141,7 +141,7 @@ Select __Edit&nbsp;Song&nbsp;Lists__ in the left side of the
 management window.  On the right side of the window below the player
 is a list of your songs.  Select a song in the right side of the
 window.  Select the left arrow button
-( [[images/LeftButton-B.png|left-arrow]] )
+( [[/images/LeftButton-B.png|left-arrow]] )
 in the middle of the lower section.  This will add the song you
 selected to the song list that is being created.
 
@@ -151,7 +151,7 @@ of the song list.
 
 Select some more songs and add each of them to the song list.
 
- [[images/en/Install/gs-sl-D.png|gs-sl]] 
+ [[/images/en/Install/gs-sl-D.png|gs-sl]] 
 
 Close the management window.  The song list is automatically saved.
 
@@ -163,10 +163,10 @@ song list that you just created.
 
 The song list will load into the player.  Select the
 __Play&nbsp;/&nbsp;Pause__ button
-( [[images/player-b-playpause-A.png|b-pp]] )
+( [[/images/player-b-playpause-A.png|b-pp]] )
 to start the music playing.
 
- [[images/en/Install/gs-player-B.png|Player]] 
+ [[/images/en/Install/gs-player-B.png|Player]] 
 
 #### More information
 

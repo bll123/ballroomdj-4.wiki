@@ -35,14 +35,14 @@ the download button) is version 3 and not version 4.
 On your Windows computer, start VLC.  Select the __Help__ menu, and
 select __Check for Updates__.
 
- [[images/en/Install/maint-win-vlc-chk-b.png|maint-win-vlc-chk]] 
+ [[/images/en/Install/maint-win-vlc-chk-b.png|maint-win-vlc-chk]] 
 
 If a new version of VLC is available, a dialog similar to the
 following picture will be displayed.  Check to make sure the update is
 not to version 4 and select __Yes__, and then follow the VLC installer
 instructions.
 
- [[images/en/Install/maint-win-vlc-upg-b.png|maint-win-vlc-upg]] 
+ [[/images/en/Install/maint-win-vlc-upg-b.png|maint-win-vlc-upg]] 
 
 __Windows Support Libraries__
 

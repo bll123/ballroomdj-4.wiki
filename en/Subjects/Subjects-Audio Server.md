@@ -36,7 +36,7 @@ an outside server.
 Be sure to set the __User__ and __Password__ to your desired user and
 password combinations.
 
- [[images/en/Subjects/aud-src-conf-A.png|aud-src-conf]] 
+ [[/images/en/Subjects/aud-src-conf-A.png|aud-src-conf]] 
 
 References:
 <br>[Configuration / Audio Sources](Configuration-Audio%20Sources)

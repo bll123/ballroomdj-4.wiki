@@ -31,9 +31,9 @@ be displayed.
 
 <!-- re-used by howto/running-a-showcase -->
 
- [[images/en/Subjects/musicq-disp-option-A.png|musicq-disp-option-a]] 
+ [[/images/en/Subjects/musicq-disp-option-A.png|musicq-disp-option-a]] 
 
- [[images/en/Subjects/musicq-tabs-A.png|musicq-tabs-a]] 
+ [[/images/en/Subjects/musicq-tabs-A.png|musicq-tabs-a]] 
 
 
 #### Configuring Music Queues
@@ -41,7 +41,7 @@ be displayed.
 The music queues are configured in
 __Configure&nbsp;/&nbsp;Music&nbsp;Queues__.
 
- [[images/en/Subjects/musicq-conf-C.png|musicq-conf]] 
+ [[/images/en/Subjects/musicq-conf-C.png|musicq-conf]] 
 
 If the __Active__ switch is off, the music queue inherits its
 configuration from the main music queue.  There is no need to copy the
@@ -98,7 +98,7 @@ The __Play&nbsp;When&nbsp;Queued__ and
 __Show&nbsp;Extra&nbsp;Queue&nbsp;Buttons__ switches are turned on.
 __Pause&nbsp;Each&nbsp;Song__ and __Play&nbsp;Announcements__ are off.
 
- [[images/en/Subjects/musicq-conf-teach-C.png|musicq-conf-teach]] 
+ [[/images/en/Subjects/musicq-conf-teach-C.png|musicq-conf-teach]] 
 
 As the queue dance buttons will be active, it is easy to quickly
 select a dance using the _Queue&nbsp;Dance_ button (or five dances
@@ -113,14 +113,14 @@ to the music queue).
 <br>__References:__
 <br>[Management / Playlist Management](Management-Playlist%20Management)
 
- [[images/en/Subjects/musicq-tabs-teach-A.png|musicq-tabs-teach-a]] 
+ [[/images/en/Subjects/musicq-tabs-teach-A.png|musicq-tabs-teach-a]] 
 
 #### Using Music Queues in the Player
 
 In the player, each music queue is displayed as a notebook tab.
 Selecting a music queue allows you to manage that music queue.
 
- [[images/en/Subjects/musicq-tabs-teach-A.png|musicq-tabs-teach-a]] 
+ [[/images/en/Subjects/musicq-tabs-teach-A.png|musicq-tabs-teach-a]] 
 
 In the __Request__ tab, the requests are queued to the last managed
 music queue. The name of the last managed queue will be displayed next
@@ -128,7 +128,7 @@ to the __Queue__ button.  To change which music queue the request will
 be queued to, select the music queue you want, then re-select the
 _Request_ tab.
 
- [[images/en/Subjects/musicq-req-B.png|musicq-req-b]] 
+ [[/images/en/Subjects/musicq-req-B.png|musicq-req-b]] 
 
 The red light in the music queue tab indicates which music queue is
 selected for playback.  Songs to play will be pulled from the music

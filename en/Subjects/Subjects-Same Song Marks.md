@@ -29,7 +29,7 @@ mouse click) on each song.
 
 Select __Mark&nbsp;as&nbsp;Same&nbsp;Song__ in the __Actions__ menu.
 
- [[images/en/Subjects/samesong-mm-B.png|samesong-mm]] 
+ [[/images/en/Subjects/samesong-mm-B.png|samesong-mm]] 
 
 #### Adding Additional Songs to an Existing Set
 

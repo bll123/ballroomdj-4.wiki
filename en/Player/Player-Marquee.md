@@ -31,7 +31,7 @@ displayed can be changed in
 [Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configuration-Display%20Settings)
 using the _Marquee_ selection.
 
- [[images/en/Player/player-marquee-B.png|player-marquee]] 
+ [[/images/en/Player/player-marquee-B.png|player-marquee]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_

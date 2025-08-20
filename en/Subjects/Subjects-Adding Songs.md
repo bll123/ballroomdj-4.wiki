@@ -16,7 +16,7 @@ When processing is complete, a _Complete_ messages will be displayed
 in the processing status box.  The _New&nbsp;Files_ message will indicate
 how many new audio files were added to the database.
 
- [[images/en/Subjects/adding-songs-A.png|adding-songs-A]] 
+ [[/images/en/Subjects/adding-songs-A.png|adding-songs-A]] 
 
 #### Adding Songs in a Separate Folder
 

@@ -35,7 +35,7 @@ the music queue settings.
 
 Select the __Queue__ button to queue the song.
 
- [[images/en/Player/ext-req-E.png|ext-req]] 
+ [[/images/en/Player/ext-req-E.png|ext-req]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 08:21:07; BDJ4 version 4.15.1)_

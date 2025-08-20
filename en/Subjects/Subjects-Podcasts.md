@@ -24,7 +24,7 @@ On the podcast web page, there will be a button to link to the
 podcast.  "Walled Garden" podcasts such as Apple, Spotify, Amazon, etc.
 are not supported.   Only a standard RSS podcast link is supported.
 
- [[images/en/Subjects/podcast-links-A.png|podcast-links]] 
+ [[/images/en/Subjects/podcast-links-A.png|podcast-links]] 
 
 The button can be dragged and dropped into the _Import&nbsp;Playlist_
 dialog window.  Or right-click on the button in your web browser,
@@ -38,7 +38,7 @@ For this example, the podcast
 [But Why: A Podcast for Curious Kids](https://www.npr.org/podcasts/474377890/but-why-a-podcast-for-curious-kids)
 will be used.
 
- [[images/en/Subjects/podcast-import-B.png|podcast-import]] 
+ [[/images/en/Subjects/podcast-import-B.png|podcast-import]] 
 
 #### Checking the Connection
 

@@ -47,7 +47,7 @@ button.
 After the reorganization is complete, exit BDJ4 and restart BDJ4 to
 ensure the database is reloaded.
 
- [[images/en/Subjects/org-music-reorg-A.png|org-music-reorg]] 
+ [[/images/en/Subjects/org-music-reorg-A.png|org-music-reorg]] 
 
 ###### Automatic Organization
 
@@ -62,7 +62,7 @@ song data is changed, for example when using the
 The _Database&nbsp;Update&nbsp;/&nbsp;Reorganize_ function should be
 run once, as auto-organization will not rename existing audio files.
 
- [[images/en/Subjects/org-music-conf-B.png|org-music-conf]] 
+ [[/images/en/Subjects/org-music-conf-B.png|org-music-conf]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2024-03-31 09:17:12; BDJ4 version 4.8.1)_

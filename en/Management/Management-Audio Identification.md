@@ -16,7 +16,7 @@ current / selected display can be modified in
 [Display&nbsp;Settings](Configuration-Display%20Settings) using the
 _Audio&nbsp;ID&nbsp;Match&nbsp;List_ and _Audio&nbsp;ID_ selections.
 
- [[images/en/Management/audioid-B.png|audioid]] 
+ [[/images/en/Management/audioid-B.png|audioid]] 
 
 #### Traversing the Song Listing
 

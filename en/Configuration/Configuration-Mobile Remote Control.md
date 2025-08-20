@@ -30,10 +30,10 @@ __QR Code__: Select the link to display a QR code in your browser. The
 QR code can be scanned with your mobile phone or tablet. (The link
 will show your computer's name, not what is shown in the example).
 
- [[images/en/Configuration/MobileRemoteControl-H.png|mobile-remote-control]] 
+ [[/images/en/Configuration/MobileRemoteControl-H.png|mobile-remote-control]] 
 
- [[images/en/Configuration/MobileRemoteControl-Screen1-B.jpg|mrc-screen-1]] 
- [[images/en/Configuration/MobileRemoteControl-Screen2-B.jpg|mrc-screen-2]] 
+ [[/images/en/Configuration/MobileRemoteControl-Screen1-B.jpg|mrc-screen-1]] 
+ [[/images/en/Configuration/MobileRemoteControl-Screen2-B.jpg|mrc-screen-2]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-15 06:33:14; BDJ4 version 4.15.0)_

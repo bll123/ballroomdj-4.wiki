@@ -23,7 +23,7 @@ the __Maximum&nbsp;Play&nbsp;Time__ is set to 1:30 minutes.
 
 Close the configuration window to save the configuration changes.
 
- [[images/en/HowTo/mixer-conf-musicq-E.png|mixer-conf-musicq]] 
+ [[/images/en/HowTo/mixer-conf-musicq-E.png|mixer-conf-musicq]] 
 
 #### Turn on the Extra Queues
 
@@ -31,14 +31,14 @@ In the __Player__, open the __Options__ menu, and turn on
 __Show&nbsp;Extra&nbsp;Queues__ and
 __Switch&nbsp;Queue&nbsp;When&nbsp;Empty__.
 
- [[images/en/HowTo/mixer-player-options-D.png|mixer-player-options]] 
+ [[/images/en/HowTo/mixer-player-options-D.png|mixer-player-options]] 
 
 #### Start the Dance
 
 In the __Player__, select the main music queue and use the
 __Queue&nbsp;Playlist__ button to queue the regular playlist for the
 dance. Use the __Play&nbsp;/&nbsp;Pause__
-( [[images/player-b-playpause-A.png|b-pp]] )
+( [[/images/player-b-playpause-A.png|b-pp]] )
 button to start the dance.
 
 #### Adding Songs for the Mixer
@@ -49,14 +49,14 @@ Next, select the __Request__ tab.  Note that the label next to the
 ___Queue___ button now displays ___Mixer___.  This is the queue to
 which the songs will be added.
 
- [[images/en/HowTo/mixer-req-A.png|mixer-req]] 
+ [[/images/en/HowTo/mixer-req-A.png|mixer-req]] 
 
 Use the filter button
-( [[images/FilterSongsButton-A.png|b-filter]] )
+( [[/images/FilterSongsButton-A.png|b-filter]] )
 and select the dance and rating you want to play.  Select the
 __Apply__ button.
 
- [[images/en/HowTo/mixer-req-filter-A.png|mixer-req-filter]] 
+ [[/images/en/HowTo/mixer-req-filter-A.png|mixer-req-filter]] 
 
 For each song you want to play for the mixer, select the song, then select the
 __Queue__ button.
@@ -70,12 +70,12 @@ Select the ___Mixer___ music queue, and
 select the __Set&nbsp;Queue&nbsp;for&nbsp;Playback__ button.  The
 selection light for the ___Mixer___ queue will be lit.
 
- [[images/en/HowTo/mixer-set-music-q-A.png|mixer-set-music-q]] 
+ [[/images/en/HowTo/mixer-set-music-q-A.png|mixer-set-music-q]] 
 
 When the
 music stops playing, make the mixer announcement, then select the
 __Play&nbsp;/&nbsp;Pause__
-( [[images/player-b-playpause-A.png|b-pp]] )
+( [[/images/player-b-playpause-A.png|b-pp]] )
 button to start the music playing.  When the mixer has finished,
 playback will automatically switch back to the main music queue, and
 playback will continue from the main music queue.

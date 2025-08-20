@@ -25,7 +25,7 @@ disabled, and the songs from the playlist are listed.
 The song editor can then be used to edit the songs from the selected
 playlist.
 
- [[images/en/Management/mm-filters-A.png|mm-filters]] 
+ [[/images/en/Management/mm-filters-A.png|mm-filters]] 
 
 Note that the _Dance&nbsp;Rating_ filter will select any songs that
 have the selected rating or better.
@@ -63,7 +63,7 @@ will also act upon the Music&nbsp;Manager's current selection.
 
 <!-- this image also used in removing-songs -->
 
- [[images/en/Management/mm-actions-menu-E.png|mm-actions-menu]] 
+ [[/images/en/Management/mm-actions-menu-E.png|mm-actions-menu]] 
 
 __Actions&nbsp;/&nbsp;Mark as Same Song__ will mark the
 selected songs as the same song.
@@ -102,7 +102,7 @@ marked as the same song.
 <br>__References:__
 <br>[Subjects / Same&nbsp;Song&nbsp;Marks](Subjects-Same%20Song%20Marks)
 
- [[images/en/Management/mm-same-song-B.png|mm-same-song]] 
+ [[/images/en/Management/mm-same-song-B.png|mm-same-song]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:17:14; BDJ4 version 4.15.1)_

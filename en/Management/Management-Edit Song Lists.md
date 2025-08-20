@@ -20,16 +20,16 @@ _Side&#8209;by&#8209;Side&nbsp;Song&nbsp;List_ and
 _Side&#8209;by&#8209;Side&nbsp;Song&nbsp;Selection_ selections.
 
 The left arrow
-button&nbsp;( [[images/LeftButton-B.png|Left&nbsp;Arrow]] )
+button&nbsp;( [[/images/LeftButton-B.png|Left&nbsp;Arrow]] )
 in-between the two listings will add the current song selection to the
 song list.  Multiple songs may be selected in the song selection list
 by holding down the _Control_ key when clicking on each song.
 
- [[images/en/Management/sl-side-by-side-C.png|sl-side-by-side]] 
+ [[/images/en/Management/sl-side-by-side-C.png|sl-side-by-side]] 
 
 #### Song List Editor
 
- [[images/en/Management/sl-options-menu-C.png|sl-options-menu]] 
+ [[/images/en/Management/sl-options-menu-C.png|sl-options-menu]] 
 
 An alternate layout is available by turning off the
 _Side&#8209;by&#8209;Side&nbsp;View_ in the __Options__ menu.  The
@@ -44,11 +44,11 @@ Multiple songs may be selected in the song selection list by holding
 down the _Control_ key when clicking on each song.  Use the _Select_
 button at the top of the listing to add the songs to the song list.
 
- [[images/en/Management/sl-standard-D.png|sl-standard]] 
+ [[/images/en/Management/sl-standard-D.png|sl-standard]] 
 
 #### Naming the Song List
 
- [[images/en/Management/sl-name-entry-B.png|sl-name-entry]] 
+ [[/images/en/Management/sl-name-entry-B.png|sl-name-entry]] 
 
 At the top of the song list, there is an entry box with the song list
 name.  This defaults to _New&nbsp;Song&nbsp;List_.  Click in the entry
@@ -76,7 +76,7 @@ _Side&#8209;by&#8209;Side&nbsp;View_ image above).
 The song selection list can be filtered so that you can find the dance
 and type of song easily.
 
- [[images/en/Management/sl-filter-button-B.png|sl-filter-button]] 
+ [[/images/en/Management/sl-filter-button-B.png|sl-filter-button]] 
 
 Use the filter button&nbsp;(![Filter
 Songs](https://ballroomdj4.sourceforge.io/wikiimg/FilterSongsButton-A.png))
@@ -86,7 +86,7 @@ be updated.  The filter dialog will stay open so it can be used again.
 The filters displayed can be adjusted in
 [Configuration&nbsp;/&nbsp;Dialogs](Configuration-Dialogs).
 
- [[images/en/Management/sl-filter-dialog-A.png|sl-filter-dialog]] 
+ [[/images/en/Management/sl-filter-dialog-A.png|sl-filter-dialog]] 
 
 Note that the _Dance&nbsp;Rating_ filter will select any songs that
 have the selected rating __or better__.
@@ -100,19 +100,19 @@ selection filters.
 #### Modifying the Song List
 
 At the top of the song list, the move-to-top button
-( [[images/MoveToTopButton-B.png|move-to-top]] )
+( [[/images/MoveToTopButton-B.png|move-to-top]] )
 will move the currently selected song to the top.  The move up and
 move down buttons
-( [[images/UpButton-B.png|move-up]] ,
- [[images/DownButton-B.png|move-down]] )
+( [[/images/UpButton-B.png|move-up]] ,
+ [[/images/DownButton-B.png|move-down]] )
 will move the song up and down.  The remove button
-( [[images/RemoveSongButton-B.png|remove]] )
+( [[/images/RemoveSongButton-B.png|remove]] )
 will remove the selection from the song list.
 
 #### Reviewing a Song
 
 While in the song list or the song selection, select the play button
-( [[images/PlayButton-A.png|Play]] )
+( [[/images/PlayButton-A.png|Play]] )
 above the listing to play the currently selected song.
 
 Note that the play/pause button in the player section will not play
@@ -121,7 +121,7 @@ the selected song, it is only used for song currently in the player.
 #### Editing a Song
 
 While in the song list or the song selection, select the edit button
-( [[images/EditButton-B.png|edit]] )
+( [[/images/EditButton-B.png|edit]] )
 to edit a song.  This will open the
 [Song&nbsp;Editor](Management-Song%20Editor) with the currently
 selected song.  Be sure to use the __Save__ button while in the song
@@ -133,7 +133,7 @@ The _Statistics_ tab displays information about the song list.  The
 number of songs, the total time, and a breakdown of how many songs for
 each dance is displayed.
 
- [[images/en/Management/sl-statistics-B.png|sl-statistics-B]] 
+ [[/images/en/Management/sl-statistics-B.png|sl-statistics-B]] 
 
 #### Edit Menu
 
@@ -153,7 +153,7 @@ from your storage device and start a new song list.  If the song list
 being deleted is a podcast, all podcast episodes will be removed from
 the database.
 
- [[images/en/Management/sl-edit-menu-B.png|sl-edit-menu-A]] 
+ [[/images/en/Management/sl-edit-menu-B.png|sl-edit-menu-A]] 
 
 #### Actions Menu
 
@@ -168,7 +168,7 @@ __Actions&nbsp;/&nbsp;Swap__ will swap the previously selected song
 with the currently selected song.  The previously selected song has
 its sequence number highlighted.
 
- [[images/en/Management/sl-swap-A.png|sl-swap]] 
+ [[/images/en/Management/sl-swap-A.png|sl-swap]] 
 
 __Actions&nbsp;/&nbsp;Truncate__ will truncate the song list
 starting from the currently selected song.
@@ -179,7 +179,7 @@ select the playlist from which to build a new song list.  Adjust the
 time limit (HH:MM) to set how many hours and minutes of songs will be
 played.
 
- [[images/en/Management/sl-actions-menu-C.png|sl-actions-menu]] 
+ [[/images/en/Management/sl-actions-menu-C.png|sl-actions-menu]] 
 
 #### Export Menu
 
@@ -190,7 +190,7 @@ __Export&nbsp;/&nbsp;Export&nbsp;for&nbsp;BDJ4__ creates a
 folder with songs and database that can be imported into another
 instance of BDJ4.
 
- [[images/en/Management/sl-export-menu-D.png|sl-export-menu]] 
+ [[/images/en/Management/sl-export-menu-D.png|sl-export-menu]] 
 
 #### Import Menu
 
@@ -204,7 +204,7 @@ __Export&nbsp;/&nbsp;Export&nbsp;for&nbsp;BDJ4__.
 __Import&nbsp;/&nbsp;Import&nbsp;from&nbsp;iTunes__ imports a
 playlist from iTunes.
 
- [[images/en/Management/sl-import-menu-E.png|sl-import-menu]] 
+ [[/images/en/Management/sl-import-menu-E.png|sl-import-menu]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:23:49; BDJ4 version 4.15.1)_

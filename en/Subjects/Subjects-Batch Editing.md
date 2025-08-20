@@ -20,7 +20,7 @@ song filter, or a selection of songs chosen manually.
 Select __Manage__ and __Music&nbsp;Manager__.
 
 Select the filter button
-( [[images/FilterSongsButton-A.png|filter&nbsp;songs]] ).
+( [[/images/FilterSongsButton-A.png|filter&nbsp;songs]] ).
 <br>
 (See: [Subjects&nbsp;/&nbsp;Filter&nbsp;Dialog](Subjects-Filter%20Dialog)).
 
@@ -51,14 +51,14 @@ Switch to the [Song&nbsp;Editor](Management-Song%20Editor) tab.  In
 the __Actions__ menu, select __Edit&nbsp;All__.  Certain fields (e.g.
 _Title_) that may not be edited in a batch edit will be disabled.
 
- [[images/en/Subjects/be-se-disabled-A.png|be-se-disabled]] 
+ [[/images/en/Subjects/be-se-disabled-A.png|be-se-disabled]] 
 <br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
 The _Save_ button will be disabled, and an _Edit&nbsp;All_ label will
 be displayed next to the _Save_ button to indicate that the song
 editor is in edit all mode.
 
- [[images/en/Subjects/be-se-editall-mode-A.png|be-se-editall-mode]] 
+ [[/images/en/Subjects/be-se-editall-mode-A.png|be-se-editall-mode]] 
 <br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor / Edit
 
 #### Setting the Song Information
@@ -77,7 +77,7 @@ In the __Actions__ menu, select __Cancel&nbsp;Edit&nbsp;All__.
 The changes made to the song will be cleared, and the song editor will
 leave edit all mode.
 
- [[images/en/Subjects/be-se-cancel-editall-A.png|be-se-cancel-editall]] 
+ [[/images/en/Subjects/be-se-cancel-editall-A.png|be-se-cancel-editall]] 
 <br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
 #### Applying a Batch Edit
@@ -87,7 +87,7 @@ In the __Actions__ menu, select __Apply&nbsp;Edit&nbsp;All__.
 The changes made to the song will be applied to the entire selection
 of songs, and the song editor will leave edit all mode.
 
- [[images/en/Subjects/be-se-apply-editall-A.png|be-se-apply-editall]] 
+ [[/images/en/Subjects/be-se-apply-editall-A.png|be-se-apply-editall]] 
 <br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
 #### Example 1: Setting the Rating for All Songs (Entire Database)
@@ -121,7 +121,7 @@ spelling, _Michael&nbsp;Bublé_.
 
 Select __Manage__, __Music&nbsp;Manager__. Open the filter songs
 dialog using the filter button
-( [[images/FilterSongsButton-A.png|filter&nbsp;songs]] ).
+( [[/images/FilterSongsButton-A.png|filter&nbsp;songs]] ).
 Enter _michael&nbsp;b_ in the search field, and select __Apply__.
 
 The music manager will display all songs that have _michael&nbsp;b_ in

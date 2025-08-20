@@ -22,17 +22,17 @@ _Playable&nbsp;Status_ filter.
 <br>[Configuration&nbsp;/&nbsp;Dialogs](Configuration-Dialogs)
 
 Adding a status: select the __Add&nbsp;New__
-( [[images/AddNewButton-E.png|Add&nbsp;New]] )
+( [[/images/AddNewButton-E.png|Add&nbsp;New]] )
 button.  Click on the status name to edit the name.  Use the up and
 down
-arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
+arrows&nbsp;( [[/images/DownButton-B.png|move-up]] )
 to adjust the order in which the statuses appear.
 
 Removing a status: Select the status and select the
-__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
+__Delete__&nbsp;( [[/images/DeleteButton-E.png|Delete]] )
 button.
 
- [[images/en/Configuration/EditStatus-F.png|edit-status]] 
+ [[/images/en/Configuration/EditStatus-F.png|edit-status]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_

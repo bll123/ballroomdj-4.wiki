@@ -124,7 +124,7 @@ After you have selected the installation folder, select the
 __Install__ or __Upgrade__ button and wait for the
 __Installation&nbsp;Completed__ message.
 
- [[images/en/Install/Linux-Installer-D.png|BallroomDJ 4 Installer on Linux]] 
+ [[/images/en/Install/Linux-Installer-D.png|BallroomDJ 4 Installer on Linux]] 
 
 #### Getting Help
 

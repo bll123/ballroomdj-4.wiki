@@ -28,7 +28,7 @@ is set to 6:00 minutes to allow the entire song to play.
 
 Close the configuration window to save the configuration changes.
 
- [[images/en/HowTo/showcase-conf-musicq-B.png|showcase-conf-musicq]] 
+ [[/images/en/HowTo/showcase-conf-musicq-B.png|showcase-conf-musicq]] 
 
 #### Running the Showcase
 
@@ -40,7 +40,7 @@ __Set&nbsp;Queue&nbsp;for&nbsp;Playback__ button.
 
 <!-- re-used by subjects/music-queues -->
 
- [[images/en/Subjects/musicq-disp-option-A.png|showcase-disp-option-a]] 
+ [[/images/en/Subjects/musicq-disp-option-A.png|showcase-disp-option-a]] 
 
 ###### Playing a Song not in the Database
 
@@ -51,12 +51,12 @@ _Marquee&nbsp;Display_ field if desired. Select the __Queue__ button
 to queue the song for playback.
 
 Use the __Play&nbsp;/&nbsp;Pause__
-( [[images/player-b-playpause-A.png|b-pp]] )
+( [[/images/player-b-playpause-A.png|b-pp]] )
 button to start playing the song.  The __Pause&nbsp;at&nbsp;End__
 toggle will be turned on as __Pause&nbsp;Each&nbsp;Song__ is set on for
 the music queue.
 
- [[images/en/HowTo/showcase-ext-req-C.png|showcase-ext-req]] 
+ [[/images/en/HowTo/showcase-ext-req-C.png|showcase-ext-req]] 
 
 ###### Playing a Song in the Database
 
@@ -64,7 +64,7 @@ Select the ___Request___ tab, and choose the song to play.  Select the
 __Queue__ button to add the song to the ___Showcase___ music queue.
 
 Use the __Play&nbsp;/&nbsp;Pause__
-( [[images/player-b-playpause-A.png|b-pp]] )
+( [[/images/player-b-playpause-A.png|b-pp]] )
 button to start playing the song.
 
 If required, you may need to select the __Fade__ button to stop
@@ -79,7 +79,7 @@ In some cases, the participants might not be ready, and a different
 song must be played.  For example, there is a Waltz ready to be
 played, and instead a Tango will be played.  Move the Tango to the top
 of the queue, then select the __Move&nbsp;Up__ button once more.
-( [[images/UpButton-B.png|move-up]] )
+( [[/images/UpButton-B.png|move-up]] )
 This will swap the Tango and the Waltz.  The music must be stopped in
 order to swap the song at the top of the queue with the song that is
 ready to be played.  The Tango will be ready to play, and the Waltz

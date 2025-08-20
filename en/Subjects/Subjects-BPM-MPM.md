@@ -30,7 +30,7 @@ In [Configure&nbsp;/&nbsp;General](Configuration-General), the
 __BPM__ setting can be set to _BPM_ or _MPM_. This affects the display
 of the BPM/MPM of the song and which label (BPM/MPM) is displayed.
 
- [[images/en/Subjects/bpm-conf-general-A.png|bpm-conf-general]] 
+ [[/images/en/Subjects/bpm-conf-general-A.png|bpm-conf-general]] 
 
 For the examples below, MPM will be used.
 
@@ -51,7 +51,7 @@ range for a dance (see [Song&nbsp;Editor](#song-editor) below).
 
 <!-- this images is also used in Subjects/Announcements -->
 
- [[images/en/Subjects/ann-edit-dance-D.png|bpm-edit-dance]] 
+ [[/images/en/Subjects/ann-edit-dance-D.png|bpm-edit-dance]] 
 
 #### Display Configuration
 
@@ -62,7 +62,7 @@ _Song&nbsp;Editor_ columns and add BPM/MPM.
 
 Also add BPM/MPM to the various song listings and music queues as you prefer.
 
- [[images/en/Subjects/bpm-disp-settings-C.png|bpm-disp-settings]] 
+ [[/images/en/Subjects/bpm-disp-settings-C.png|bpm-disp-settings]] 
 
 #### Song Editor
 
@@ -78,9 +78,9 @@ set to MPM and when set to BPM.
 The BPM/MPM range display is determined as explained in
 [Dance&nbsp;Configuration](#dance-configuration) above.
 
- [[images/en/Subjects/bpm-se-mpm-B.png|bpm-se-mpm]] 
+ [[/images/en/Subjects/bpm-se-mpm-B.png|bpm-se-mpm]] 
 
- [[images/en/Subjects/bpm-se-bpm-A.png|bpm-se-bpm]] 
+ [[/images/en/Subjects/bpm-se-bpm-A.png|bpm-se-bpm]] 
 
 #### Using the BPM Counter
 
@@ -90,7 +90,7 @@ __Actions__ menu of the [Song&nbsp;Editor](Management-Song%20Editor).
 Select the song to edit in the
 [Song&nbsp;Editor](Management-Song%20Editor), and select the play
 button
-( [[images/PlayButton-A.png|play]] )
+( [[/images/PlayButton-A.png|play]] )
 to play the song.
 
 Click in the blue box in time with the beat.  The BPM&nbsp;Counter
@@ -105,7 +105,7 @@ song editor to save the changes.
 
 <!-- this image is re-used: see management/song-editor -->
 
- [[images/en/Management/se-bpm-counter-C.png|se-bpm-counter]] 
+ [[/images/en/Management/se-bpm-counter-C.png|se-bpm-counter]] 
 
 <br>__References:__
 <br>[Management / Song Editor](Management-Song%20Editor)

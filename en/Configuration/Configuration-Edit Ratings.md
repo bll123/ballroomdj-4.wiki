@@ -22,11 +22,11 @@ button to add a new rating. Click on the name of the new rating to
 change the name.  Then click on the weight to set the weight.
 
 Use the up and down
-arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
+arrows&nbsp;( [[/images/DownButton-B.png|move-up]] )
 to move the rating to its correct position.
 
 Removing a rating: Select the rating and select the
-__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
+__Delete__&nbsp;( [[/images/DeleteButton-E.png|Delete]] )
 button.
 
 Modifying a rating: Select the rating, then select the name entry
@@ -35,7 +35,7 @@ the weight or select the weight and type in the new weight.
 The _Unrated_ rating may not have its name
 changed.
 
- [[images/en/Configuration/EditRatings-F.png|edit-ratings]] 
+ [[/images/en/Configuration/EditRatings-F.png|edit-ratings]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_

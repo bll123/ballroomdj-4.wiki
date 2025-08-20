@@ -75,7 +75,7 @@ Make sure to exit BDJ4 if it is already started.
 Start the installer by double clicking the downloaded file in your
 Downloads folder. (This image shows an out of date installer).
 
- [[images/en/Install/Windows-Install-File-Select.png|BallroomDJ 4 File Selection on Windows]] 
+ [[/images/en/Install/Windows-Install-File-Select.png|BallroomDJ 4 File Selection on Windows]] 
 
 If windows displays the __Windows Protected your PC__ message, select
 __More Info__, then __Run Anyway__.  BallroomDJ&nbsp;4 has no malware
@@ -96,7 +96,7 @@ After you have selected the installation folder, select the
 __Install__ or __Upgrade__ button and wait for the
 __Installation&nbsp;Completed__ message.
 
- [[images/en/Install/Windows-Installer-D.png|BallroomDJ 4 Installer on Windows]] 
+ [[/images/en/Install/Windows-Installer-D.png|BallroomDJ 4 Installer on Windows]] 
 
 If the VLC application is not installed, the VLC installer will be
 downloaded and started for you.  In the Windows __User Account
@@ -106,7 +106,7 @@ should be in the VLC __Choose Components__ selection.
 
 Scroll down until you see __File Type Associations__.
 
- [[images/en/Install/Windows-Install-VLC-Comp.png|VLC Installer on Windows]] 
+ [[/images/en/Install/Windows-Install-VLC-Comp.png|VLC Installer on Windows]] 
 
 If you do not use VLC as your current media player, select the __File
 Type Associations__ checkbox twice.  The first click will turn on all
