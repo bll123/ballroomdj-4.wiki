@@ -31,10 +31,8 @@ To update the anti-virus definitions for Windows Defender, do:
 1. Open command prompt (cmd.exe) as administrator and change directory to
 c:\Program&nbsp;Files\Windows&nbsp;Defender
 * Type: MpCmdRun.exe&nbsp;-removedefinitions&nbsp;-dynamicsignatures
-<br>
 and press the enter key.
 * Type: MpCmdRun.exe&nbsp;-SignatureUpdate
-<br>
 and press the enter key.
 
 ##### Updating BallroomDJ 4 : Make a Backup
