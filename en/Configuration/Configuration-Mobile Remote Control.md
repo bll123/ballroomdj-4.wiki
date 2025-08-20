@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Mobile Remote Control can be used to
+<span id="blurb" style="color:#4559bf;">_Mobile Remote Control can be used to
 control BDJ4 from your mobile device._</span>
 
 ### Configure : Mobile Remote Control

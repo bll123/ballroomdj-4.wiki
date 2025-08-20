@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Genres are optional._</span>
+<span id="blurb" style="color:#4559bf;">_Genres are optional._</span>
 
 ### Configure : Edit Genres
 

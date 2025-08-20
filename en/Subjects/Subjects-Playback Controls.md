@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The playback of a song can be
+<span id="blurb" style="color:#4559bf;">_The playback of a song can be
 adjusted with the Song Start, Song End, Speed Adjustment
 and Volume Adjustment._</span>
 

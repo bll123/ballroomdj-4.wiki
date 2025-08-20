@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The song selection, request and music
+<span id="blurb" style="color:#4559bf;">_The song selection, request and music
 manager song listings can be filtered to display selected songs._</span>
 
 ### Filter Dialog

@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The user interface tab has settings for
+<span id="blurb" style="color:#4559bf;">_The user interface tab has settings for
 how the user interface is displayed._</span>
 
 ### Configure : User Interface

@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Organization configures how the audio
+<span id="blurb" style="color:#4559bf;">_Organization configures how the audio
 files are stored on your computer._</span>
 
 ### Configure : Organization

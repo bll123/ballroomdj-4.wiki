@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_BPM/MPM can be set for each song and is
+<span id="blurb" style="color:#4559bf;">_BPM/MPM can be set for each song and is
 used by the DJ to help select appropriate songs for a dance._</span>
 
 
@@ -24,7 +24,7 @@ minute.  This can also be confusing, as dances can be in 2/4&nbsp;time
 Some people prefer to use beats per minute, and others measures per
 minute.
 
-##### BPM/MPM Configuration
+#### BPM/MPM Configuration
 
 In [Configure&nbsp;/&nbsp;General](Configuration-General), the
 __BPM__ setting can be set to _BPM_ or _MPM_. This affects the display
@@ -34,7 +34,7 @@ of the BPM/MPM of the song and which label (BPM/MPM) is displayed.
 
 For the examples below, MPM will be used.
 
-##### Dance Configuration
+#### Dance Configuration
 
 In
 [Configure&nbsp;/&nbsp;Edit&nbsp;Dances](Configuration-Edit%20Dances),
@@ -53,7 +53,7 @@ range for a dance (see [Song&nbsp;Editor](#song-editor) below).
 
  [[images/en/Subjects/ann-edit-dance-D.png|bpm-edit-dance]] 
 
-##### Display Configuration
+#### Display Configuration
 
 In
 [Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configuration-Display%20Settings),
@@ -64,7 +64,7 @@ Also add BPM/MPM to the various song listings and music queues as you prefer.
 
  [[images/en/Subjects/bpm-disp-settings-C.png|bpm-disp-settings]] 
 
-##### Song Editor
+#### Song Editor
 
 In the [Song&nbsp;Editor](Management-Song%20Editor), the BPM/MPM
 can be set for the song.  Select or type in the BPM/MPM and then
@@ -82,7 +82,7 @@ The BPM/MPM range display is determined as explained in
 
  [[images/en/Subjects/bpm-se-bpm-A.png|bpm-se-bpm]] 
 
-##### Using the BPM Counter
+#### Using the BPM Counter
 
 The BPM Counter can be accessed from BPM/MPM menu selection in the
 __Actions__ menu of the [Song&nbsp;Editor](Management-Song%20Editor).

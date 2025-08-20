@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Status is optional and can be used to
+<span id="blurb" style="color:#4559bf;">_Status is optional and can be used to
 track the status of songs._</span>
 
 ### Configure : Edit Status

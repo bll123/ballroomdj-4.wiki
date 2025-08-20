@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The song selection filter and quick edit
+<span id="blurb" style="color:#4559bf;">_The song selection filter and quick edit
 dialogs field selection may be configured here._</span>
 
 ### Configure : Dialogs
@@ -8,7 +8,7 @@ dialogs field selection may be configured here._</span>
 The fields displayed in the song selection filter dialog and the quick
 edit dialog may be configured here.
 
-##### Filter Songs
+#### Filter Songs
 
 The song selection filter has several filters that are not normally
 displayed.  These filters can be turned on here.
@@ -28,7 +28,7 @@ _Dance&nbsp;Level_, _Status_, _Favorite_, and _Playable&nbsp;Status_.
 
  [[images/en/Configuration/FilterDisplay-Dialog-All-A.png|filter-dialog-all]] 
 
-##### Quick Edit
+#### Quick Edit
 
 The quick edit dialog allows the following fields:
 _Speed&nbsp;Adjustment_, _Volume&nbsp;Adjustment_, _Dance&nbsp;Level_,

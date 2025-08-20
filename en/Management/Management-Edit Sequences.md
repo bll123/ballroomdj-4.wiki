@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_A sequence is a playlist with an exact
+<span id="blurb" style="color:#4559bf;">_A sequence is a playlist with an exact
 sequence of dances and the songs are selected by BDJ4._</span>
 
 
@@ -9,7 +9,7 @@ sequence of dances and the songs are selected by BDJ4._</span>
 
 In all cases, the sequence is automatically saved.
 
-##### The Sequence Editor
+#### The Sequence Editor
 
 The left side of the window has the list of dances to choose from, and
 the right side of the window contains the sequence.
@@ -28,7 +28,7 @@ to remove a dance from the sequence.
 
  [[images/en/Management/seq-D.png|seq]] 
 
-##### Naming the Sequence
+#### Naming the Sequence
 
  [[images/en/Management/seq-name-entry-A.png|seq-name-entry-A]] 
 
@@ -47,7 +47,7 @@ _New&nbsp;Sequence_. To rename it afterwards, simply select
 __Edit&nbsp;/&nbsp;Load__ from the menu.  Select
 _New&nbsp;Sequence_, then enter the new name of the sequence.
 
-##### Edit Menu
+#### Edit Menu
 
  [[images/en/Management/seq-edit-menu-B.png|seq-edit-menu]] 
 
@@ -65,7 +65,7 @@ _Copy&nbsp;of_ prefixed to the old name.
 __Edit&nbsp;/&nbsp;Delete__ will delete the currently loaded
 sequence from your storage device and start a new sequence.
 
-##### Song Selection
+#### Song Selection
 
 To filter which songs are selected by BDJ4 when the sequence is
 played, change the playlist settings in

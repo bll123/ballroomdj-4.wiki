@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Dance ratings are used in automatic and
+<span id="blurb" style="color:#4559bf;">_Dance ratings are used in automatic and
 sequenced song selection._</span>
 
 ### Configure : Edit Ratings

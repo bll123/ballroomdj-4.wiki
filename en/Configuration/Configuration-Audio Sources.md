@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Configuration for remote audio sources
+<span id="blurb" style="color:#4559bf;">_Configuration for remote audio sources
 and BDJ4 servers._</span>
 
 ### Configure : Audio Sources

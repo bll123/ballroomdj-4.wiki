@@ -10,7 +10,7 @@ that are useful for classical music.
 
 There is also a unique feature in BDJ4 for classical music.
 
-##### Classical Music Audio Tags
+#### Classical Music Audio Tags
 
 Classical music will use more audio tags than general music.  Some of
 the audio tags that may be desired are: _Work_,
@@ -24,7 +24,7 @@ the song selection and the song editor can be set in
 
  [[images/en/Subjects/cm-conf-dispset-B.png|cm-conf-dispset]] 
 
-##### Classical Music Title
+#### Classical Music Title
 
 In [Configuration&nbsp;/&nbsp;General](Configuration-General), if
 the _Use&nbsp;Work&nbsp;and&nbsp;Movement_ setting is turned on, and
@@ -52,7 +52,7 @@ an exact format.
 
  [[images/en/Subjects/cm-se-B.png|cm-se]] 
 
-##### Audio Tag Sort Order
+#### Audio Tag Sort Order
 
 If the corresponding sort order is set for an audio tag, then BDJ4
 will sort according to the sort order value, not the display value.
@@ -63,7 +63,7 @@ letter _C_ section.  If the _Composer&nbsp;Sort&nbsp;Order_
 is set to _Orff,&nbsp;Carl_, then the song would show up in the letter
 _O_ section, and _Carl&nbsp;Orff_ would be displayed.
 
-##### Classical Music Display
+#### Classical Music Display
 
 Many of the audio tags for classical music tend to be rather long.  In
 the music manager, text that is too long to be displayed will be
@@ -74,7 +74,7 @@ to see a tooltip with the full display.
 
  [[images/en/Subjects/cm-mm-disp-B.png|cm-mm-disp]] 
 
-##### Selecting an Entire Work
+#### Selecting an Entire Work
 
 BDJ4 has a unique feature to select an entire work.
 
@@ -94,13 +94,13 @@ When using an automatic or sequenced playlist, the entire work will be
 selected.
 <br>See [Subjects&nbsp;/&nbsp;Grouping](Subjects-Grouping)
 
-##### Sorting Classical Music
+#### Sorting Classical Music
 
 The defaults shipped with BDJ4 may not have the sort orders that you
 want to use.  To add new sort orders, the data/sortopt.txt file must
 be edited.  [Contact](Getting%20Help) the development team for help.
 
-##### Organizing Classical Music
+#### Organizing Classical Music
 
 The defaults shipped with BDJ4 may not have the organization that you
 want to use.  To add a new organization path, the data/orgopt.txt file must

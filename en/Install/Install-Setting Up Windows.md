@@ -7,7 +7,7 @@
 The settings outlined here prevent Windows from interrupting a DJ
 session.
 
-##### Scheduling Windows Updates
+#### Scheduling Windows Updates
 
 ###### Windows 10
 
@@ -37,13 +37,13 @@ hours you prefer).
 
  [[images/en/Install/set-win11-upd-A.png|set-win11-upd]] 
 
-##### Power Settings
+#### Power Settings
 
 Starting with version 4.3.2.1, the BDJ4 player will prevent the
 Windows system from going to sleep.  The power settings can be set to
 your preference.
 
-##### Notification Settings
+#### Notification Settings
 
 This is one (rather severe) method to prevent notifications. There are
 alternative methods to prevent notifications that can be used.
@@ -69,7 +69,7 @@ Turn the __Notifications__ toggle switch off.
 
  [[images/en/Install/set-win11-notify-A.png|set-win11-notify]] 
 
-##### System Sounds
+#### System Sounds
 
 System sounds made by various programs and widgets may interrupt the
 dancer's experience.

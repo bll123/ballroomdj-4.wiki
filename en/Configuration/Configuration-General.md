@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The general tab provide settings that
+<span id="blurb" style="color:#4559bf;">_The general tab provide settings that
 affect the entire BDJ4 application._</span>
 
 ### Configure : General

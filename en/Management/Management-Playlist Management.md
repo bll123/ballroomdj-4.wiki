@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Playlist management configures playlist
+<span id="blurb" style="color:#4559bf;">_Playlist management configures playlist
 controls and per dance controls for song lists, sequences and
 automatic playlists, song selection filters for automatic and
 sequenced playlists, and podcast controls for podcasts._</span>
@@ -13,7 +13,7 @@ In all cases, the playlist is automatically saved.
 
 Automatic playlists are created using playlist management.
 
-##### Playlist Controls
+#### Playlist Controls
 
 Playlist controls are in the __Settings__ tab and are applicable to
 song lists, sequences and automatic playlists.
@@ -46,7 +46,7 @@ for each song for this playlist.
 <br>[Configuration / Music Queues](Configuration-Music%20Queues)
 <br>[Configuration / Edit Dances](Configuration-Edit%20Dances)
 
-##### Song Selection Filters
+#### Song Selection Filters
 
 Song selection filters are in the __Settings__ tab and are applicable
 to sequences and automatic playlists.
@@ -89,7 +89,7 @@ not be played.
 <br>__References:__
 <br>[Configuration / Edit Status](Configuration-Edit%20Status)
 
-##### Per Dance Playlist Controls
+#### Per Dance Playlist Controls
 
 The per dance playlist controls are in the __Dances__ tab.  These
 controls are applicable to song lists, sequences and automatic
@@ -121,7 +121,7 @@ changed.
 
  [[images/en/Management/plmgmt-dance-controls-D.png|plmgmt-dance-controls]] 
 
-##### Podcast Controls
+#### Podcast Controls
 
  [[images/en/Management/plmgmt-podcast-controls-B.png|plmgmt-podcast-controls]] 
 
@@ -135,7 +135,7 @@ imported, the retention period will be applied.  Any episodes older
 than __Days&nbsp;to&nbsp;Keep__ will be removed from the database and
 from the podcast song list.
 
-##### Naming the Playlist
+#### Naming the Playlist
 
  [[images/en/Management/plmgmt-name-entry-B.png|plmgmt-name-entry]] 
 
@@ -155,7 +155,7 @@ as _New&nbsp;Playlist_. To rename it afterwards, simply select
 __Edit&nbsp;/&nbsp;Load__ from the menu.  Select _New&nbsp;Playlist_,
 then enter the new name of the automatic playlist.
 
-##### Edit Menu
+#### Edit Menu
 
  [[images/en/Management/plmgmt-edit-menu-B.png|plmgmt-edit-menu]] 
 

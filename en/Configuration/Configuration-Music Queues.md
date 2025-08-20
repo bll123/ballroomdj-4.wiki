@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The music queue controls configures
+<span id="blurb" style="color:#4559bf;">_The music queue controls configures
 playback for each music queue._</span>
 
 ### Configure : Music Queues

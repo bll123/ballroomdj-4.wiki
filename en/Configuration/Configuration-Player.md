@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Basic configuration for the player._</span>
+<span id="blurb" style="color:#4559bf;">_Basic configuration for the player._</span>
 
 ### Configure : Player
 

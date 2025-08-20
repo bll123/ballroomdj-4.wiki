@@ -27,7 +27,7 @@ __Support__: Opens the support display window (see below).
 
 __Exit__: Closes all BDJ4 windows and exits the application.
 
-##### Starter Actions Menu
+#### Starter Actions Menu
 
  [[images/en/Starter/starter-menu-A.png|starter-menu]] 
 
@@ -52,7 +52,7 @@ folders are used to create another BDJ4 installation with a separate
 database.  (Linux and Windows only).
 <br>See: [Subjects&nbsp;/&nbsp;Alternate&nbsp;Folders](Subjects-Alternate%20Folders)
 
-##### Support
+#### Support
 
  [[images/en/Starter/starter-support-E.png|starter-support]] 
 
@@ -69,7 +69,7 @@ corresponding page in your browser.
 The __Send&nbsp;Support&nbsp;Message__ button will open a new window
 where a support message can be sent (see below).
 
-##### Support Messages
+#### Support Messages
 
  [[images/en/Starter/starter-support-msg-A.png|starter-support-msg]] 
 

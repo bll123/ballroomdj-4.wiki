@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_External requests allow
+<span id="blurb" style="color:#4559bf;">_External requests allow
 playback of a song that is not in the database._</span>
 
 
@@ -10,7 +10,7 @@ playback of a song that is not in the database._</span>
 An external request adds a song that is not in the database to the
 music queue.
 
-##### Playing a song that is not in the database.
+#### Playing a song that is not in the database.
 
 In the [Player](Player-Player), first select the music queue that
 the song will be added to.  The external request will be added to the

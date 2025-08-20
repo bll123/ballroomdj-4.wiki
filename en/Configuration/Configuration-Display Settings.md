@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Display settings changes the columns
+<span id="blurb" style="color:#4559bf;">_Display settings changes the columns
 displayed in music queues, song listings and in the Song&nbsp;Editor._</span>
 
 ### Configure : Display Settings

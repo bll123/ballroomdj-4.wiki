@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The marquee can be displayed on a
+<span id="blurb" style="color:#4559bf;">_The marquee can be displayed on a
 monitor or projected on to a screen or wall so that the dancers can
 see the upcoming dances._</span>
 

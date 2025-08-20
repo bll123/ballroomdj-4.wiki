@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The mobile marquee will display the
+<span id="blurb" style="color:#4559bf;">_The mobile marquee will display the
 upcoming songs on a mobile device._</span>
 
 ### Configure : Mobile Marquee

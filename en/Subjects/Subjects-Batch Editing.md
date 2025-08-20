@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Batch editing uses the song editor to
+<span id="blurb" style="color:#4559bf;">_Batch editing uses the song editor to
 make changes to multiple songs._</span>
 
 
@@ -15,7 +15,7 @@ Batch editing allows changes to song information for the entire
 database, the songs in a playlist, a set of songs selected using the
 song filter, or a selection of songs chosen manually.
 
-##### Selecting the Songs to Edit
+#### Selecting the Songs to Edit
 
 Select __Manage__ and __Music&nbsp;Manager__.
 
@@ -45,23 +45,23 @@ displayed.
 Review the list of songs displayed or selected and make sure that
 these are the songs you want to change.
 
-##### Starting a Batch Edit
+#### Starting a Batch Edit
 
 Switch to the [Song&nbsp;Editor](Management-Song%20Editor) tab.  In
 the __Actions__ menu, select __Edit&nbsp;All__.  Certain fields (e.g.
 _Title_) that may not be edited in a batch edit will be disabled.
 
  [[images/en/Subjects/be-se-disabled-A.png|be-se-disabled]] 
-<br><span style="color:#4559bf;">__Music Manager / Song Editor /
+<br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
 The _Save_ button will be disabled, and an _Edit&nbsp;All_ label will
 be displayed next to the _Save_ button to indicate that the song
 editor is in edit all mode.
 
  [[images/en/Subjects/be-se-editall-mode-A.png|be-se-editall-mode]] 
-<br><span style="color:#4559bf;">__Music Manager / Song Editor / Edit
+<br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor / Edit
 
-##### Setting the Song Information
+#### Setting the Song Information
 
 In the [Song&nbsp;Editor](Management-Song%20Editor), change the
 song information that you want changed for the selected songs.  The
@@ -70,7 +70,7 @@ changes to the fields made here will be applied to all selected songs.
 Be aware for fields such as _Tags_, the entire field will be replaced,
 and any existing tags will be lost.
 
-##### Cancelling a Batch Edit
+#### Cancelling a Batch Edit
 
 In the __Actions__ menu, select __Cancel&nbsp;Edit&nbsp;All__.
 
@@ -78,9 +78,9 @@ The changes made to the song will be cleared, and the song editor will
 leave edit all mode.
 
  [[images/en/Subjects/be-se-cancel-editall-A.png|be-se-cancel-editall]] 
-<br><span style="color:#4559bf;">__Music Manager / Song Editor /
+<br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
-##### Applying a Batch Edit
+#### Applying a Batch Edit
 
 In the __Actions__ menu, select __Apply&nbsp;Edit&nbsp;All__.
 
@@ -88,9 +88,9 @@ The changes made to the song will be applied to the entire selection
 of songs, and the song editor will leave edit all mode.
 
  [[images/en/Subjects/be-se-apply-editall-A.png|be-se-apply-editall]] 
-<br><span style="color:#4559bf;">__Music Manager / Song Editor /
+<br><span id="caption" style="color:#4559bf;">__Music Manager / Song Editor /
 
-##### Example 1: Setting the Rating for All Songs (Entire Database)
+#### Example 1: Setting the Rating for All Songs (Entire Database)
 
 In order to use [automatic](Subjects-Automatic%20Playlists) or
 [sequenced](Subjects-Sequenced%20Playlists) playlists, the dance
@@ -113,7 +113,7 @@ Now select __Actions&nbsp;/&nbsp;Apply&nbsp;Edit&nbsp;All__ from the menu.
 The change to the dance rating will be applied to all songs in the
 database.
 
-##### Example 2: Fixing an Artist Name (Selection of Songs)
+#### Example 2: Fixing an Artist Name (Selection of Songs)
 
 For this example, suppose that some songs have the artist set to
 _Michael&nbsp;Buble_, and you want to change the artist to the proper

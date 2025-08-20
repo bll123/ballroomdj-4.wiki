@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_A song list is a playlist with
+<span id="blurb" style="color:#4559bf;">_A song list is a playlist with
 songs selected and ordered by the DJ._</span>
 
 
@@ -9,7 +9,7 @@ songs selected and ordered by the DJ._</span>
 
 In all cases, the song list is automatically saved.
 
-##### Side-by-Side View
+#### Side-by-Side View
 
 This is the default layout.  The left side of the window has the song
 list, and the right side has the song selection.  Due to the side by
@@ -27,7 +27,7 @@ by holding down the _Control_ key when clicking on each song.
 
  [[images/en/Management/sl-side-by-side-C.png|sl-side-by-side]] 
 
-##### Song List Editor
+#### Song List Editor
 
  [[images/en/Management/sl-options-menu-C.png|sl-options-menu]] 
 
@@ -46,7 +46,7 @@ button at the top of the listing to add the songs to the song list.
 
  [[images/en/Management/sl-standard-D.png|sl-standard]] 
 
-##### Naming the Song List
+#### Naming the Song List
 
  [[images/en/Management/sl-name-entry-B.png|sl-name-entry]] 
 
@@ -65,13 +65,13 @@ _New&nbsp;Song&nbsp;List_.  To rename it afterwards, simply select
 __Edit&nbsp;/&nbsp;Load__ from the menu.  Select
 _New&nbsp;Song&nbsp;List_, then enter the new name of the song list.
 
-##### Song Selection Indicators
+#### Song Selection Indicators
 
 The song selection listing will display a mark before each song that
 is already in the song list.  (See the
 _Side&#8209;by&#8209;Side&nbsp;View_ image above).
 
-##### Filtering the Song Selection
+#### Filtering the Song Selection
 
 The song selection list can be filtered so that you can find the dance
 and type of song easily.
@@ -97,7 +97,7 @@ Any other filters that have been selected in the filter dialog remain
 active.  Use the __Reset__ button in the filter dialog to clear all song
 selection filters.
 
-##### Modifying the Song List
+#### Modifying the Song List
 
 At the top of the song list, the move-to-top button
 ( [[images/MoveToTopButton-B.png|move-to-top]] )
@@ -109,7 +109,7 @@ will move the song up and down.  The remove button
 ( [[images/RemoveSongButton-B.png|remove]] )
 will remove the selection from the song list.
 
-##### Reviewing a Song
+#### Reviewing a Song
 
 While in the song list or the song selection, select the play button
 ( [[images/PlayButton-A.png|Play]] )
@@ -118,7 +118,7 @@ above the listing to play the currently selected song.
 Note that the play/pause button in the player section will not play
 the selected song, it is only used for song currently in the player.
 
-##### Editing a Song
+#### Editing a Song
 
 While in the song list or the song selection, select the edit button
 ( [[images/EditButton-B.png|edit]] )
@@ -127,7 +127,7 @@ to edit a song.  This will open the
 selected song.  Be sure to use the __Save__ button while in the song
 editor.
 
-##### Statistics
+#### Statistics
 
 The _Statistics_ tab displays information about the song list.  The
 number of songs, the total time, and a breakdown of how many songs for
@@ -135,7 +135,7 @@ each dance is displayed.
 
  [[images/en/Management/sl-statistics-B.png|sl-statistics-B]] 
 
-##### Edit Menu
+#### Edit Menu
 
 __Edit&nbsp;/&nbsp;Load__ will open a dialog to select an existing
 song list.  Select a song list and then the __Select__ button to load
@@ -155,7 +155,7 @@ the database.
 
  [[images/en/Management/sl-edit-menu-B.png|sl-edit-menu-A]] 
 
-##### Actions Menu
+#### Actions Menu
 
 __Actions&nbsp;/&nbsp;Mix__ will use BDJ4's automatic dance
 and song selection process to mix the songs in the song list into a
@@ -181,7 +181,7 @@ played.
 
  [[images/en/Management/sl-actions-menu-C.png|sl-actions-menu]] 
 
-##### Export Menu
+#### Export Menu
 
 __Export&nbsp;/&nbsp;Export&nbsp;Playlist__
 creates an M3U, JSPF or XSPF playlist file that can be used in other players.
@@ -192,7 +192,7 @@ instance of BDJ4.
 
  [[images/en/Management/sl-export-menu-D.png|sl-export-menu]] 
 
-##### Import Menu
+#### Import Menu
 
 __Import&nbsp;/&nbsp;Import&nbsp;Playlist__ imports local (M3U, JSPF,
 XSFP) or remote playlists.

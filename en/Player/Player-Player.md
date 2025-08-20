@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The player is the main interface used
+<span id="blurb" style="color:#4559bf;">_The player is the main interface used
 for playback of songs._</span>
 
 
@@ -9,7 +9,7 @@ for playback of songs._</span>
 
  [[images/en/Player/player-A.png|player]] 
 
-##### Player Display
+#### Player Display
 
  [[images/en/Player/player-display-A.png|player-display]] 
 
@@ -34,7 +34,7 @@ The time remaining display shows how many seconds are left to play in
 the song.  The time played is displayed to the right of the position
 slider.
 
-##### Player Controls
+#### Player Controls
 
 __Fade__: The fade button will fade out the song using the queue's
 configured fade out time and stop playing the song.  Any gap
@@ -85,7 +85,7 @@ __Volume__: Sets the playback volume.
 <br>__References:__
 <br>__Default&nbsp;Volume__ in [Configuration&nbsp;/&nbsp;Player](Configuration-Player)
 
-##### Music Queue Controls
+#### Music Queue Controls
 
  [[images/en/Player/player-music-q-controls-A.png|player-music-q-controls]] 
  [[images/en/Player/player-music-q-q-playlist-A.png|player-music-q-q-playlist]] 
@@ -134,7 +134,7 @@ __Queue 5__: Select a dance from the drop-down to add five instances
 of that dance to the queue.  The special playlist __QueueDance__ is
 used to select the songs.
 
-##### Requests
+#### Requests
 
 Select the _Request_ tab to view the song selection listing.  The
 dance drop-down may be used to quickly change which dance is
@@ -150,7 +150,7 @@ Select a song and select the __Queue__ button to add a song to the music
 queue.  The selected song will be added after the currently selected
 song in the music queue.
 
-##### Actions Menu
+#### Actions Menu
 
  [[images/en/Player/player-actions-menu-F.png|player-actions-menu]] 
 
@@ -180,7 +180,7 @@ history queue and the current song from the last saved state.
 <br>
 See: [Player&nbsp;/&nbsp;Reload](Player-Reload)
 
-##### Marquee Menu
+#### Marquee Menu
 
 If the marquee is set to _Off_ in _Configure&nbsp;/&nbsp;Marquee_, the
 marquee menu will be disabled.
@@ -199,7 +199,7 @@ __Marquee / Recover Marquee__: If the marquee is displayed somewhere where it
 cannot be located, this selection will bring the marquee window back
 to the current screen.
 
-##### Export Menu
+#### Export Menu
 
  [[images/en/Player/player-export-menu-A.png|player-export-menu]] 
 
@@ -213,7 +213,7 @@ When selected, a dialog to select a folder is displayed.  It is highly
 recommended that a new empty folder be created and used to hold the
 exported files.
 
-##### Options Menu
+#### Options Menu
 
  [[images/en/Player/player-options-menu-C.png|player-options-menu]] 
 

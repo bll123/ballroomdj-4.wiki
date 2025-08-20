@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Dances defines which dances can be
+<span id="blurb" style="color:#4559bf;">_Dances defines which dances can be
 selected._</span>
 
 ### Configure : Edit Dances

@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Announcements are used to announce an
+<span id="blurb" style="color:#4559bf;">_Announcements are used to announce an
 upcoming dance._</span>
 
 
@@ -16,7 +16,7 @@ Announcements are useful when a marquee cannot be displayed in the
 venue, and are also helpful if the marquee is not visible by all of
 the dancers.
 
-##### Adding the Announcements to the Database
+#### Adding the Announcements to the Database
 
 First, the announcements must be added to the BallroomDJ&nbsp;4
 database.  You can record your own announcements or find pre-recorded
@@ -33,7 +33,7 @@ __Manage&nbsp;/&nbsp;Update&nbsp;Database&nbsp;/&nbsp;Check&nbsp;for&nbsp;New__.
 <br>(See
 [Adding&nbsp;Songs&nbsp;to&nbsp;the&nbsp;Database](Subjects-Adding%20Songs)).
 
-##### Associate the Announcement with a Dance
+#### Associate the Announcement with a Dance
 
 Now, using __Configure&nbsp;/&nbsp;Edit&nbsp;Dances__, select the
 dance to edit, select the __Announcement__ file chooser button with
@@ -47,7 +47,7 @@ will be played.
 
  [[images/en/Subjects/ann-edit-dance-D.png|ann-edit-dance]] 
 
-##### Playing Announcements
+#### Playing Announcements
 
 The announcement audio file(s) are now configured, but will not play
 unless turned on for the music queue or the playlist.
@@ -64,14 +64,14 @@ disadvantage of this method is that any requested songs added to the
 queue will not have an announcement played (as there is no playlist
 associated with the song added to the queue).
 
-##### Configuring a Music Queue to Play Announcements
+#### Configuring a Music Queue to Play Announcements
 
 In __Configure&nbsp;/&nbsp;Music&nbsp;Queues__, turn on the
 __Play&nbsp;Announcements__ switch.
 
  [[images/en/Subjects/ann-mq-C.png|ann-mq]] 
 
-##### Configuring a Playlist to Play Announcements
+#### Configuring a Playlist to Play Announcements
 
 In __Manage&nbsp;/&nbsp;Playlist&nbsp;Management__, load the playlist to be
 configured, and turn on the __Play&nbsp;Announcements__ switch.

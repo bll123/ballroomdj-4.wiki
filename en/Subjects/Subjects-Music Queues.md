@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Each music queue can be configured with
+<span id="blurb" style="color:#4559bf;">_Each music queue can be configured with
 its own playback settings._</span>
 
 
@@ -19,7 +19,7 @@ Up to four music queues may be configured.
 The music queue configuration options allow outstanding flexibility in
 BallroomDJ&nbsp;4.
 
-##### Displaying Music Queues in the Player
+#### Displaying Music Queues in the Player
 
 Start the player, and in the __Options__ menu, select the
 __Show&nbsp;Extra&nbsp;Queues__ checkbox.
@@ -36,7 +36,7 @@ be displayed.
  [[images/en/Subjects/musicq-tabs-A.png|musicq-tabs-a]] 
 
 
-##### Configuring Music Queues
+#### Configuring Music Queues
 
 The music queues are configured in
 __Configure&nbsp;/&nbsp;Music&nbsp;Queues__.
@@ -87,7 +87,7 @@ teaching.  See the example below for a music queue set up for teaching.
 <br>[Configure / Music Queues](Configuration-Music%20Queues)
 <br>[Management / Playlist Management](Management-Playlist%20Management)
 
-##### Example: Setting up a Music Queue for Teaching
+#### Example: Setting up a Music Queue for Teaching
 
 One possible setup for a music queue used for teaching could have the
 fade-out time set to one second, the gap set to 0.5 seconds and the
@@ -115,7 +115,7 @@ to the music queue).
 
  [[images/en/Subjects/musicq-tabs-teach-A.png|musicq-tabs-teach-a]] 
 
-##### Using Music Queues in the Player
+#### Using Music Queues in the Player
 
 In the player, each music queue is displayed as a notebook tab.
 Selecting a music queue allows you to manage that music queue.

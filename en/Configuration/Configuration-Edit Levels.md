@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Dance levels are optional and are used
+<span id="blurb" style="color:#4559bf;">_Dance levels are optional and are used
 in automatic and sequenced playlists._</span>
 
 ### Configure : Edit Levels

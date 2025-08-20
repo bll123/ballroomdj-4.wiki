@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_An automatic or sequenced playlist may
+<span id="blurb" style="color:#4559bf;">_An automatic or sequenced playlist may
 be used to create a song list._</span>
 
 
@@ -11,7 +11,7 @@ A song list may be created from an automatic or sequenced playlist.
 The song list can then be adjusted afterwards.  In the following
 example, an automatic playlist is used to create a song list.
 
-##### Create an Automatic Playlist
+#### Create an Automatic Playlist
 
 For this example, the automatic playlist will be set to have the
 following dances with a count of 5: _Waltz_, _Foxtrot_, _Tango_.
@@ -35,7 +35,7 @@ time for _Viennese&nbsp;Waltz_ will be set to 2:00.
 
  [[images/en/Subjects/create-song-list-dances-B.png|create-sl-dances]] 
 
-##### Create a Song List Using the Automatic Playlist
+#### Create a Song List Using the Automatic Playlist
 
 Now switch to [Edit&nbsp;Song&nbsp;Lists](Management-Edit%20Song%20Lists).
 Select the __Actions&nbsp;/&nbsp;Create from Playlist__ menu item.
@@ -48,7 +48,7 @@ example, a time limit of thirty minutes is used.
 
 Rename the example song list to __example-create__.
 
-##### Playlist Settings are Copied
+#### Playlist Settings are Copied
 
 The playlist settings from the automatic or sequenced playlist are
 copied to the new song list.  The _Maximum&nbsp;Play&nbsp;Time_,
@@ -63,7 +63,7 @@ also copied to the created song list.
 
  [[images/en/Subjects/create-song-list-sl-B.png|create-sl-sl]] 
 
-##### Statistics
+#### Statistics
 
 Looking at the statistics of the created song list, 60 songs were
 added to the song list (the test songs used for this example are

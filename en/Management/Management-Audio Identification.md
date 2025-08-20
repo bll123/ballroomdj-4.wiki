@@ -1,13 +1,13 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Audio identification uses third party
+<span id="blurb" style="color:#4559bf;">_Audio identification uses third party
 services to identify the song and retrieve the song information._</span>
 
 
 
 ### Manage : Audio Identification
 
-##### Display Columns
+#### Display Columns
 
 The fields displayed in audio identification can be set in
 [Display&nbsp;Settings](Configuration-Display%20Settings).  The
@@ -18,7 +18,7 @@ _Audio&nbsp;ID&nbsp;Match&nbsp;List_ and _Audio&nbsp;ID_ selections.
 
  [[images/en/Management/audioid-B.png|audioid]] 
 
-##### Traversing the Song Listing
+#### Traversing the Song Listing
 
 Audio identification works in conjunction with the music manager. The
 __First__, __Next__ and __Previous__ buttons traverse the songs
@@ -26,7 +26,7 @@ selected in the music manager.
 <br>__References:__
 <br>[Management / Music&nbsp;Manager](Management-Music%20Manager)
 
-##### Match List
+#### Match List
 
 When the audio identification tab is selected, a query is sent to
 identify the song.  This may take several seconds to finish.  During
@@ -40,7 +40,7 @@ This row will remain in position as the list is scrolled.
 Each of the other rows in the match list will have a score assigned
 indicating how close of a match the song is to the original.
 
-##### Current and Selected Song Data
+#### Current and Selected Song Data
 
 Below the match list, the current and selected song data is displayed.
 The left column is always the current data for the song. The right

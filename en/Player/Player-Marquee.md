@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_The marquee is used to display a list
+<span id="blurb" style="color:#4559bf;">_The marquee is used to display a list
 of upcoming songs._</span>
 
 ### Marquee

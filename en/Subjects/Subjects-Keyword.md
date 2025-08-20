@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_A keyword is used to indicate a special
+<span id="blurb" style="color:#4559bf;">_A keyword is used to indicate a special
 category and prevent the song from being selected for automatic and
 sequenced playlists._</span>
 

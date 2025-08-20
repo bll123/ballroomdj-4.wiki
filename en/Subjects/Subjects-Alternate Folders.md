@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-<span style="color:#4559bf;">_Alternate folders are used to create an
+<span id="blurb" style="color:#4559bf;">_Alternate folders are used to create an
 additional BDJ4 instance with a separate database._</span>
 
 
@@ -26,7 +26,7 @@ installation does not duplicate the executable programs, and both the
 main installation and the alternate installation can be run at the
 same time if desired.
 
-##### Setting up an Alternate Folder
+#### Setting up an Alternate Folder
 
 In the BDJ4 starter, select __Set&nbsp;Up&nbsp;Alternate&nbsp;Folder__
 from the _Actions_ menu.
@@ -46,7 +46,7 @@ be installed, and the desktop shortcut created.
 
  [[images/en/Subjects/alt-installer-A.png|alt-installer]] 
 
-##### Updating up an Alternate Folder
+#### Updating up an Alternate Folder
 
 Any time BDJ4 is updated, all alternate folders will also be updated
 (version 4.8.1).
