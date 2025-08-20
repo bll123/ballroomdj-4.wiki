@@ -1,7 +1,5 @@
 [Wiki Home](Home)
 
-__TOC__
-
 ## Installing BallroomDJ 4 on Windows
 
 Supported Platforms as of 2023-3-15: Windows&nbsp;10&nbsp;(64-bit),
