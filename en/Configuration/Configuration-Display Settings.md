@@ -34,7 +34,7 @@ information display.
 
 Use the spinbox at the top of the screen to select which display to
 configure.  Select a column and use the left and right
-arrows&nbsp;( [[images/RightButton-B.png|right]] )
+arrows&nbsp;( [[images/RightButton-B.png]] )
 to remove and add columns to display.  Use the up and down
 arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
 to change the order in which the columns are displayed.
