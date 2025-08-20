@@ -78,7 +78,7 @@ Make sure to exit BDJ4 if it is already started.
 Start the installer by double clicking the downloaded file in your
 Downloads folder. (This image shows an out of date installer).
 
-[[images/en/Install/Windows-Install-File-Select.png|BallroomDJ 4 File Selection on Windows]]
+[[images/Windows-Install-File-Select.png|BallroomDJ 4 File Selection on Windows]]
 
 If windows displays the __Windows Protected your PC__ message, select
 __More Info__, then __Run Anyway__.  BallroomDJ&nbsp;4 has no malware
