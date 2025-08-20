@@ -36,4 +36,4 @@ function is used.
  [[/images/en/Configuration/iTunes-E.png|iTunes]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-04-11 07:56:21; BDJ4 version 4.14.0)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_

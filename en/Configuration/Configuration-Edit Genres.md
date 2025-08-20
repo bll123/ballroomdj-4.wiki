@@ -26,4 +26,4 @@ to change the order of the genres to match your preference.
  [[/images/en/Configuration/EditGenres-F.png|edit-genres]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_

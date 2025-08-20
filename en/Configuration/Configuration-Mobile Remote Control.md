@@ -36,4 +36,4 @@ will show your computer's name, not what is shown in the example).
  [[/images/en/Configuration/MobileRemoteControl-Screen2-B.jpg|mrc-screen-2]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-06-15 06:33:14; BDJ4 version 4.15.0)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_

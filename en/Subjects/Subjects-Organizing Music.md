@@ -65,4 +65,4 @@ run once, as auto-organization will not rename existing audio files.
  [[/images/en/Subjects/org-music-conf-B.png|org-music-conf]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2024-03-31 09:17:12; BDJ4 version 4.8.1)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_

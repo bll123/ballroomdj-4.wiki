@@ -94,4 +94,4 @@ Select __OK__.
  [[/images/en/Install/set-win-sound-C.png|set-win-sound]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-02-19 15:05:44; BDJ4 version 4.13.0)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_

@@ -84,4 +84,4 @@ button to remove the old dance name.
 <br>[Subjects / Batch Editing](Subjects-Batch%20Editing)
 
 [Wiki Home](Home)
-<br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_
+<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_
