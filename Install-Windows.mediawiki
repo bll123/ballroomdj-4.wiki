@@ -1,6 +1,6 @@
 [Wiki Home](Home)
 
-
+__TOC__
 
 ## Installing BallroomDJ 4 on Windows
 
