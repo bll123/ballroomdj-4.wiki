@@ -40,11 +40,11 @@ Select __Start&nbsp;New&nbsp;Sequence__ from the __Edit__ menu.
 Change the name of the sequence at the top of the window.
 
 Select each dance to be played and use the right arrow
-button&nbsp;([[images/RightButton-B.png|right]])
+button&nbsp;( [[images/RightButton-B.png|right]] )
 to add the dance to the sequence.
 
 Use the up and down
-arrows&nbsp;([[images/RightButton-B.png|left]])
+arrows&nbsp;( [[images/RightButton-B.png|left]] )
 to adjust the order of the dances in the sequence.
 
 The sequence will be saved automatically.

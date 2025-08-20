@@ -22,14 +22,14 @@ To set up an alternate folder with a separate database, use an
 Start BDJ4, then select __Create&nbsp;Profile__ in the __Profile__
 selection.
 
-[[images/en/Subjects/profile-create-B.png|profile-create]]
+ [[images/en/Subjects/profile-create-B.png|profile-create]] 
 
 Select __Configure__.
 
 In the __General__ tab in the configuration, there are two fields
 related to profiles.
 
-[[images/en/Subjects/profile-setup-A.png|profile-setup]]
+ [[images/en/Subjects/profile-setup-A.png|profile-setup]] 
 
 __Profile Name__: The profile name will appear in the profile
 selection of the starter window and will display in the title bar of
@@ -49,7 +49,7 @@ Close the configuration window and re-start BDJ4.
 After restart, the starter window will show the new profile names
 in the profile selection along with the selected profile colors.
 
-[[images/en/Subjects/profile-new-A.png|profile-new]]
+ [[images/en/Subjects/profile-new-A.png|profile-new]] 
 
 The profile order cannot be changed.  BDJ4 chooses the first empty
 profile slot to create a new profile.  A maximum of 10 profiles may be
@@ -71,7 +71,7 @@ second instance of BDJ4 will use that profile.
 Start BDJ4, select the profile to be deleted, then in the starter
 window, select __Delete&nbsp;Profile__ from the __Actions__ menu.
 
-[[images/en/Subjects/profile-delete-A.png|profile-delete]]
+ [[images/en/Subjects/profile-delete-A.png|profile-delete]] 
 
 ##### Using Multiple Profiles
 
@@ -83,7 +83,7 @@ could start BDJ4 with one profile for a ballroom party and start a
 second instance of BDJ4 using a different profile to listen to music
 on their USB headphones.
 
-[[images/en/Subjects/profile-player-sink-A.png|profile-player-sink]]
+ [[images/en/Subjects/profile-player-sink-A.png|profile-player-sink]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_

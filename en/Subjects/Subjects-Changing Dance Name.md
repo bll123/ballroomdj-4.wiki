@@ -27,17 +27,17 @@ back and forth between the _Waltz_ and the new _Slow&nbsp;Waltz_ dance
 entry, and copy the type, speed, tags, announcement (if present), MPM
 and time signature settings from _Waltz_.  Do not delete _Waltz_.
 
-[[images/en/Subjects/chg-dnc-edit-dnc-A.png|chg-dnc-edit-dnc]]
+ [[images/en/Subjects/chg-dnc-edit-dnc-A.png|chg-dnc-edit-dnc]] 
 
 Once finished, the _Configuration_ window can be closed.
 
 Now the songs with their dance set to _Waltz_ must be changed. Select
 __Manage__, and select the __Music&nbsp;Manager__ tab.  Select the
 filter
-([[images/FilterSongsButton-A.png|Filter&nbsp;Songs]])
+( [[images/FilterSongsButton-A.png|Filter&nbsp;Songs]] )
 button. In the __Dance__ drop-down, select _Waltz_, then select __Apply__.
 
-[[images/en/Subjects/chg-dnc-filter-A.png|chg-dnc-filter]]
+ [[images/en/Subjects/chg-dnc-filter-A.png|chg-dnc-filter]] 
 
 In the management window, scroll through the list and verify that you
 have selected the correct songs.  Before doing a batch edit, always
@@ -47,7 +47,7 @@ In the _Music&nbsp;Manager_, select the __Song&nbsp;Editor__ tab.
 Select the __First__ button to make sure all selections will be
 modified.  In the __Actions__ menu, select __Edit&nbsp;All__.
 
-[[images/en/Subjects/chg-dnc-menu-edit-all-A.png|chg-dnc-menu-edit-all]]
+ [[images/en/Subjects/chg-dnc-menu-edit-all-A.png|chg-dnc-menu-edit-all]] 
 
 Note that the _Song&nbsp;Editor's_ _Save_ button is now disabled, and
 _Edit&nbsp;All_ is now displayed next to the save button to indicate
@@ -58,11 +58,11 @@ _Slow&nbsp;Waltz_. The change indicator in front of _Dance_ will be
 active. Make sure no other change indicators are active, as only the
 dance should be changed.
 
-[[images/en/Subjects/chg-dnc-se-A.png|chg-dnc-se]]
+ [[images/en/Subjects/chg-dnc-se-A.png|chg-dnc-se]] 
 
 In the __Actions__ menu, select __Apply&nbsp;Edit&nbsp;All__.
 
-[[images/en/Subjects/chg-dnc-menu-apply-A.png|chg-dnc-menu-apply]]
+ [[images/en/Subjects/chg-dnc-menu-apply-A.png|chg-dnc-menu-apply]] 
 
 All of the selected songs will now have their _Dance_ set to
 _Slow&nbsp;Waltz_.
@@ -75,7 +75,7 @@ with the dance set to _Slow&nbsp;Waltz_.
 Close the _Management_ window, select
 __Configure__, and __Edit&nbsp;Dances__.  Select the __Waltz__ entry,
 then select the __Delete__
-([[images/DeleteButton-E.png|Delete]])
+( [[images/DeleteButton-E.png|Delete]] )
 button to remove the old dance name.
 
 <br>__References:__

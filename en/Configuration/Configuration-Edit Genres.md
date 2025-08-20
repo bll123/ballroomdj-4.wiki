@@ -16,14 +16,14 @@ New](https://ballroomdj4.sourceforge.io/wikiimg/AddNewButton-E.png))
 button.  Click on the name to change the name.
 
 Select the
-__Delete__&nbsp;([[images/DeleteButton-E.png|Delete]])
+__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
 button to delete a genre.
 
 Use the up and down
-arrows&nbsp;([[images/DownButton-B.png|move-up]])
+arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
 to change the order of the genres to match your preference.
 
-[[images/en/Configuration/EditGenres-F.png|edit-genres]]
+ [[images/en/Configuration/EditGenres-F.png|edit-genres]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_

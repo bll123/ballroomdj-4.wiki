@@ -49,7 +49,7 @@ audio identification process within BDJ4.  If you use the audio
 identification process and have registered an ACRCloud account, copy and
 paste the appropriate information into the configuration.
 
-[[images/en/Configuration/General-L.png|General]]
+ [[images/en/Configuration/General-L.png|General]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 09:08:27; BDJ4 version 4.15.1)_

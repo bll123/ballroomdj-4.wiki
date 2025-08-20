@@ -22,7 +22,7 @@ __Remove&nbsp;Song__ in the __Actions__ menu.
 
 <!-- image also in manage/music-manager -->
 
-[[images/en/Management/mm-actions-menu-E.png|mm-actions-menu]]
+ [[images/en/Management/mm-actions-menu-E.png|mm-actions-menu]] 
 
 The song is marked to be removed.  __No action is taken yet__. The
 music manager listing will display the song using the error color. The
@@ -30,7 +30,7 @@ __Undo&nbsp;Song&nbsp;Removal__ selection and the
 __Undo&nbsp;All&nbsp;Song&nbsp;Removals__ in the __Actions__ menu will
 be active and can be used to reset the song.
 
-[[images/en/Subjects/remove-mm-A.png|remove-mm]]
+ [[images/en/Subjects/remove-mm-A.png|remove-mm]] 
 
 ##### Undoing Song Removal
 

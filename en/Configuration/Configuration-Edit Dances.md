@@ -14,7 +14,7 @@ button to add a new dance. The dance is added with a default name of
 _New&nbsp;Dance_.  Change the name of the dance to what you want.
 
 Removing a dance: Select the dance to remove in the list.  Select the
-__Delete__&nbsp;([[images/DeleteButton-E.png|Delete]])
+__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
 button to remove the dance.
 
 Modifying a dance: Select the dance to change and change the dance
@@ -47,7 +47,7 @@ proper default when MPM is selected in the
 
 <!-- appears in install/getting started.txt also -->
 
-[[images/en/Configuration/EditDances-H.png|edit-dances]]
+ [[images/en/Configuration/EditDances-H.png|edit-dances]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 09:59:38; BDJ4 version 4.15.1)_

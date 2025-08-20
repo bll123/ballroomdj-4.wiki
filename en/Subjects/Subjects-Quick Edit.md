@@ -23,7 +23,7 @@ __Quick&nbsp;Edit:&nbsp;Current__ will edit the currently playing song.
 __Quick&nbsp;Edit:&nbsp;Selected__ will edit the currently selected
 song in the music queue or the history.
 
-[[images/en/Subjects/quick-edit-B.png|quick-edit]]
+ [[images/en/Subjects/quick-edit-B.png|quick-edit]] 
 
 ##### Quick Edit: Current
 

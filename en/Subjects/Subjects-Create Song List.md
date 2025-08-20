@@ -31,9 +31,9 @@ time will be set to 2:45.  The stop at time will be set to 22:00.  The
 dance rating will be set to _Great_.  In addition, the maximum play
 time for _Viennese&nbsp;Waltz_ will be set to 2:00.
 
-[[images/en/Subjects/create-song-list-settings-B.png|create-sl-settings]]
+ [[images/en/Subjects/create-song-list-settings-B.png|create-sl-settings]] 
 
-[[images/en/Subjects/create-song-list-dances-B.png|create-sl-dances]]
+ [[images/en/Subjects/create-song-list-dances-B.png|create-sl-dances]] 
 
 ##### Create a Song List Using the Automatic Playlist
 
@@ -44,7 +44,7 @@ In the __Create&nbsp;from&nbsp;Playlist__ dialog, select
 _example-auto_ in the playlist drop-down.  For the purposes of this
 example, a time limit of thirty minutes is used.
 
-[[images/en/Subjects/create-song-list-cfpl-A.png|create-sl-cfpl-a]]
+ [[images/en/Subjects/create-song-list-cfpl-A.png|create-sl-cfpl-a]] 
 
 Rename the example song list to __example-create__.
 
@@ -59,9 +59,9 @@ sequenced playlist to the created song list.
 In addition, the _Maximum&nbsp;Play&nbsp;Time_ settings for each dance is
 also copied to the created song list.
 
-[[images/en/Subjects/create-song-list-sl-settings-A.png|create-sl-settings]]
+ [[images/en/Subjects/create-song-list-sl-settings-A.png|create-sl-settings]] 
 
-[[images/en/Subjects/create-song-list-sl-B.png|create-sl-sl]]
+ [[images/en/Subjects/create-song-list-sl-B.png|create-sl-sl]] 
 
 ##### Statistics
 
@@ -72,7 +72,7 @@ exact multiple of the total count (28) in the automatic playlist, and
 (b) the dance selection is random, meaning that sometimes one dance or
 another may show up a little more or a little less often.
 
-[[images/en/Subjects/create-song-list-stats-A.png|create-sl-stats-a]]
+ [[images/en/Subjects/create-song-list-stats-A.png|create-sl-stats-a]] 
 
  Dance|Automatic Playlist|Song List
  -----|---------|---------

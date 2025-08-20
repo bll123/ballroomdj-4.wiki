@@ -17,7 +17,7 @@ source to what you want.
 
 Removing an audio source: Select the audio source to remove in the
 list.  Select the
-__Delete__&nbsp;([[images/DeleteButton-E.png|Delete]])
+__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
 button to remove the audio source.
 
 __Mode__: Set to _Off_, _Client_ or _Server_.
@@ -41,7 +41,7 @@ __Check Connection__:  Once a client is configured, use the
 __Check&nbsp;Connection__ button to verify that the client is
 configured correctly.  The server must be accessible.
 
-[[images/en/Configuration/AudioSources-B.png|audiosources]]
+ [[images/en/Configuration/AudioSources-B.png|audiosources]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 09:59:38; BDJ4 version 4.15.1)_

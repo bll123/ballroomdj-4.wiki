@@ -24,14 +24,14 @@ New](https://ballroomdj4.sourceforge.io/wikiimg/AddNewButton-E.png))
 button.  Click on the name to change the name.
 
 Use the up and down
-arrows&nbsp;([[images/DownButton-B.png|move-up]])
+arrows&nbsp;( [[images/DownButton-B.png|move-up]] )
 to move the level to the position you want.
 
 Select the
-__Delete__&nbsp;([[images/DeleteButton-E.png|Delete]])
+__Delete__&nbsp;( [[images/DeleteButton-E.png|Delete]] )
 button to delete a level.
 
-[[images/en/Configuration/EditLevels-F.png|edit-levels]]
+ [[images/en/Configuration/EditLevels-F.png|edit-levels]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 10:05:19; BDJ4 version 4.15.1)_

@@ -22,7 +22,7 @@ The audio tags to be displayed in the music manager, the music queue,
 the song selection and the song editor can be set in
 [Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configuration-Display%20Settings).
 
-[[images/en/Subjects/cm-conf-dispset-B.png|cm-conf-dispset]]
+ [[images/en/Subjects/cm-conf-dispset-B.png|cm-conf-dispset]] 
 
 ##### Classical Music Title
 
@@ -50,7 +50,7 @@ Note that the MusicBrainz classical music track title guide prefers a
 title that matches what is listed for the album, not one that follows
 an exact format.
 
-[[images/en/Subjects/cm-se-B.png|cm-se]]
+ [[images/en/Subjects/cm-se-B.png|cm-se]] 
 
 ##### Audio Tag Sort Order
 
@@ -72,7 +72,7 @@ truncated with an ellipsis at the end.
 In the music manager (and music queue, etc.), mouse over the display
 to see a tooltip with the full display.
 
-[[images/en/Subjects/cm-mm-disp-B.png|cm-mm-disp]]
+ [[images/en/Subjects/cm-mm-disp-B.png|cm-mm-disp]] 
 
 ##### Selecting an Entire Work
 
@@ -82,7 +82,7 @@ Suppose you want to listen to _Beethoven's_
 _Symphony&nbsp;No.&nbsp;5_.  In the Player, right-click on any
 movement in the work.
 
-[[images/en/Subjects/cm-play-work-B.png|cm-play-work]]
+ [[images/en/Subjects/cm-play-work-B.png|cm-play-work]] 
 
 The entire work will be selected.  Select the __Queue__ button to add
 the entire work to the music queue and start your playback.

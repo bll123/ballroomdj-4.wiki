@@ -34,7 +34,7 @@ dance entry is added to the list of dances in
 For the purposes of this example, the line dance will just be named
 _LD_ to keep it short.
 
-[[images/en/HowTo/ld-edit-dance-C.png|ld-edit-dance]]
+ [[images/en/HowTo/ld-edit-dance-C.png|ld-edit-dance]] 
 
 ##### Setting up the Line Dances (Marquee Display)
 
@@ -45,7 +45,7 @@ __Song&nbsp;Editor__ tab.  Use the
 dance (_LD_ in this example), and set the _Marquee&nbsp;Display_ to
 the name of the line dance.
 
-[[images/en/HowTo/ld-dance-one-A.png|ld-dance-one]]
+ [[images/en/HowTo/ld-dance-one-A.png|ld-dance-one]] 
 
 ##### Listing the Line Dances
 
@@ -54,7 +54,7 @@ dances in the dance drop-down (_LD_ in this example).  All of the line
 dances will be listed.  The _Marquee&nbsp;Display_ will be listed next
 to the dance (available starting with version 4.7.0).
 
-[[images/en/HowTo/ld-dance-list-C.png|ld-dance-list]]
+ [[images/en/HowTo/ld-dance-list-C.png|ld-dance-list]] 
 
 ##### Adding Line Dances to an Automatic Playlist
 
@@ -66,14 +66,14 @@ In [Playlist&nbsp;Management](Management-Playlist&nbsp;Management),
 load the automatic playlist to change.  Turn on the line dance (_LD_
 in this example) and set the count to the number of dances you want.
 
-[[images/en/HowTo/ld-auto-pl-B.png|ld-auto-pl]]
+ [[images/en/HowTo/ld-auto-pl-B.png|ld-auto-pl]] 
 
 ##### Marquee
 
 The _Marquee&nbsp;Display_ set for each line dance will be displayed
 on the marquee instead of the dance.
 
-[[images/en/HowTo/ld-marquee-A.png|ld-marquee]]
+ [[images/en/HowTo/ld-marquee-A.png|ld-marquee]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2024-12-23 09:52:50; BDJ4 version 4.12.8)_

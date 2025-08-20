@@ -31,7 +31,7 @@ same time if desired.
 In the BDJ4 starter, select __Set&nbsp;Up&nbsp;Alternate&nbsp;Folder__
 from the _Actions_ menu.
 
-[[images/en/Subjects/alt-starter-A.png|alt-starter]]
+ [[images/en/Subjects/alt-starter-A.png|alt-starter]] 
 
 The alternate folder installer will start.  Enter the name of the
 alternate folder.  This name will also be used for the desktop shortcut.
@@ -44,7 +44,7 @@ if desired.  On MacOS, the path cannot be changed.
 When ready, select the __Install__ button.  The alternate folder will
 be installed, and the desktop shortcut created.
 
-[[images/en/Subjects/alt-installer-A.png|alt-installer]]
+ [[images/en/Subjects/alt-installer-A.png|alt-installer]] 
 
 ##### Updating up an Alternate Folder
 

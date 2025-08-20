@@ -22,11 +22,11 @@ default.
 Additional filters that may be selected are _Genre_,
 _Dance&nbsp;Level_, _Status_, _Favorite_, and _Playable&nbsp;Status_.
 
-[[images/en/Configuration/Dialogs-A.png|dialogs]]
+ [[images/en/Configuration/Dialogs-A.png|dialogs]] 
 
-[[images/en/Configuration/FilterDisplay-Dialog-A.png|filter-dialog-default]]
+ [[images/en/Configuration/FilterDisplay-Dialog-A.png|filter-dialog-default]] 
 
-[[images/en/Configuration/FilterDisplay-Dialog-All-A.png|filter-dialog-all]]
+ [[images/en/Configuration/FilterDisplay-Dialog-All-A.png|filter-dialog-all]] 
 
 ##### Quick Edit
 

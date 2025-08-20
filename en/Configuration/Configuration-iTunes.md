@@ -15,7 +15,7 @@ preferences dialog, select the __Advanced__ tab.
 In the iTunes advanced preferences, select the __Share iTunes Library
 XML with other applications__ checkbox.
 
-[[images/en/Configuration/itunes-pref-A.png|iTunes Advanced Preferences]]
+ [[images/en/Configuration/itunes-pref-A.png|iTunes Advanced Preferences]] 
 
 ##### Configuring BallroomDJ 4 for iTunes
 
@@ -33,7 +33,7 @@ __Fields to Import__: Select which fields to import when the
 [Update&nbsp;from&nbsp;iTunes](Management-Update%20Database)
 function is used.
 
-[[images/en/Configuration/iTunes-E.png|iTunes]]
+ [[images/en/Configuration/iTunes-E.png|iTunes]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-04-11 07:56:21; BDJ4 version 4.14.0)_

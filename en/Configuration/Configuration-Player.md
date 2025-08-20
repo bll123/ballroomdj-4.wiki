@@ -34,7 +34,7 @@ The default is _Triangle_. (Triangle&nbsp;(blue),
 Quarter&nbsp;Sine&nbsp;(red), Half&nbsp;Sine&nbsp;(green),
 Exponential&nbsp;Sine&nbsp;(cyan),
 Inverted&nbsp;Parabola&nbsp;(black), Quadratic&nbsp;(magenta) ).
-[[images/en/Subjects/fadeimg-D.png|fadeimg-D]]
+ [[images/en/Subjects/fadeimg-D.png|fadeimg-D]] 
 
 __Show Speed Reset__: The 'Reset Speed to 100%' button will be
 displayed in the player.
@@ -43,9 +43,9 @@ __Clock__: The format of the clock display.
 _Local_ format is the preferred format for the system locale.
 _ISO_ format is _Day-of-the-week YYYY-MM-DD HH:MM_.
 
-[[images/en/Configuration/Player-J.png|player]]
+ [[images/en/Configuration/Player-J.png|player]] 
 
-[[images/en/Configuration/Player-Speed-Reset-B.png|player-speed-reset]]
+ [[images/en/Configuration/Player-Speed-Reset-B.png|player-speed-reset]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 09:59:38; BDJ4 version 4.15.1)_

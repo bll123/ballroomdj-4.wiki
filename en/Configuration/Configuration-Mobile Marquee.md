@@ -45,9 +45,9 @@ QR code can be copied from the browser and embedded in a document to
 be printed out so that the dancers can scan the QR Code. (The link
 will show your computer's name, not what is shown in the example).
 
-[[images/en/Configuration/MobileMarquee-I.png|mobile-marquee]]
+ [[images/en/Configuration/MobileMarquee-I.png|mobile-marquee]] 
 
-[[images/en/Configuration/MobileMarquee-Screen1-B.jpg|mm-screen-1]]
+ [[images/en/Configuration/MobileMarquee-Screen1-B.jpg|mm-screen-1]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-15 06:33:14; BDJ4 version 4.15.0)_

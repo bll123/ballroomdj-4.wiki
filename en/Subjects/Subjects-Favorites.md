@@ -23,19 +23,19 @@ purposes of this example, the _Favorite_ selection is added everywhere.
 The _Favorite_ column that will be displayed is narrow and does not
 take up much space.
 
-[[images/en/Subjects/favorite-disp-settings-C.png|favorite-disp-settings]]
+ [[images/en/Subjects/favorite-disp-settings-C.png|favorite-disp-settings]] 
 
 In [Configure&nbsp;/&nbsp;Dialogs](Configuration-Dialogs), select
 the _Favorite_ checkbox in the _Song&nbsp;Filter_ column.
 
-[[images/en/Subjects/favorite-dialogs-A.png|favorite-dialogs]]
+ [[images/en/Subjects/favorite-dialogs-A.png|favorite-dialogs]] 
 
 ##### Favorite Display
 
 Now the _Favorite_ column will be displayed as seen in the song list
 editor side-by-side view example below.
 
-[[images/en/Subjects/favorite-sample-view-C.png|favorite-filter-disp]]
+ [[images/en/Subjects/favorite-sample-view-C.png|favorite-filter-disp]] 
 
 When no favorite is selected, a hollow star is displayed
 ( __☆__ ).
@@ -71,7 +71,7 @@ The song selection can be filtered by favorites.  Using the song
 selection filter, select the favorite selection you want
 to view and select _Apply_.
 
-[[images/en/Subjects/favorite-filter-dialog-A.png|favorite-filter-dialog]]
+ [[images/en/Subjects/favorite-filter-dialog-A.png|favorite-filter-dialog]] 
 
 ##### Configuring the Favorite Display
 

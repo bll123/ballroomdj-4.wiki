@@ -29,7 +29,7 @@ _New&nbsp;Song&nbsp;List_.  In _Edit&nbsp;Song&nbsp;Lists_, select
 __Load__ from the __Edit__ menu.  Select _New&nbsp;Song&nbsp;List_.
 Change the name of the song list.  The song list will be renamed.
 
-[[images/en/Management/sl-name-entry-B.png|sl-name-entry]]
+ [[images/en/Management/sl-name-entry-B.png|sl-name-entry]] 
 
 ##### Creating a Song List Manually
 
@@ -89,7 +89,7 @@ Select a song in the song list that you want to replace.  From the
 song selection, select a new song of the same dance and add it to the
 song list.  Re-select the song being replaced and select the
 remove
-button&nbsp;([[images/RemoveSongButton-B.png|remove]]).
+button&nbsp;( [[images/RemoveSongButton-B.png|remove]] ).
 
 Continue to replace songs until you are satisfied with the new song
 list.

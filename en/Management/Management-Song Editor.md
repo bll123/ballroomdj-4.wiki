@@ -14,7 +14,7 @@ The fields displayed in the song editor can be set in
 three display columns may be configured. A full list of fields is at
 the bottom of this wiki page.
 
-[[images/en/Management/se-C.png|se]]
+ [[images/en/Management/se-C.png|se]] 
 
 ##### Traversing the Song Listing
 
@@ -40,7 +40,7 @@ the selected songs, and not the entire listing.
 
 ##### File Display
 
-[[images/en/Management/se-file-disp-A.png|se-file-disp]]
+ [[images/en/Management/se-file-disp-A.png|se-file-disp]] 
 
 If the audio file has a MusicBrainz recording ID tag set, the
 MusicBrainz logo will be displayed.
@@ -48,7 +48,7 @@ MusicBrainz logo will be displayed.
 The filename is displayed.  The music folder set in
 [Configure&nbsp;/&nbsp;General](Configuration-General) is not
 displayed as part of the filename. The copy button
-([[images/CopyButton-C.png|copy]])
+( [[images/CopyButton-C.png|copy]] )
 may be used to copy the full filename to the clipboard.
 
 ##### Change Bars
@@ -56,7 +56,7 @@ may be used to copy the full filename to the clipboard.
 When a field in the song editor is modified, a green bar is displayed
 before the field's label.
 
-[[images/en/Management/se-change-bar-A.png|se-change-bar]]
+ [[images/en/Management/se-change-bar-A.png|se-change-bar]] 
 
 ##### Saving the Changes
 
@@ -68,7 +68,7 @@ __Previous__ to switch to a different song, then switch back.
 
 ##### Actions Menu
 
-[[images/en/Management/se-actions-C.png|se-actions]]
+ [[images/en/Management/se-actions-C.png|se-actions]] 
 
 __MPM__ (or __BPM__) starts the BPM/MPM Counter.
 
@@ -107,13 +107,13 @@ selection in the __Actions__ menu.  The BPM Counter will start.
 
 <!-- this image is re-used: see subjects/bpm-mpm -->
 
-[[images/en/Management/se-bpm-counter-C.png|se-bpm-counter]]
+ [[images/en/Management/se-bpm-counter-C.png|se-bpm-counter]] 
 
 Click in the blue box in time with the beat.  Once the BPM has
 stabilized, select the __Save__ button.  To reset the count, select
 the __Reset__ button.
 
-[[images/en/Management/se-bpm-saved-A.png|se-bpm-saved]]
+ [[images/en/Management/se-bpm-saved-A.png|se-bpm-saved]] 
 
 Be sure to save the changes to the song.  The BPM is not automatically
 saved.

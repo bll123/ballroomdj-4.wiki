@@ -19,7 +19,7 @@ unless the playlist configuration allows the keyword.
 
 Example of setting the keyword for a song:
 
-[[images/en/Subjects/keyword-song-editor-A.png|keyword-song-editor]]
+ [[images/en/Subjects/keyword-song-editor-A.png|keyword-song-editor]] 
 
 Example playlist settings for an automatic playlist that includes
 holiday songs.  The _holiday_ keyword is added to
@@ -28,7 +28,7 @@ automatic playlist.  In addition, the _holiday_ keyword is added to
 __Tags__ and the __Tag&nbsp;Weight__ is set to 90 so that the holiday
 songs will have a greater chance of being selected.
 
-[[images/en/Subjects/keyword-playlist-B.png|keyword-playlist]]
+ [[images/en/Subjects/keyword-playlist-B.png|keyword-playlist]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2024-02-27 07:13:31; BDJ4 version 4.6.1)_

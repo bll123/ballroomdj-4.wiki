@@ -19,7 +19,7 @@ and the database will be exported.  The selected folder should be
 empty or a folder that has been previously used for an export. BDJ4
 will create _data_ and _music_ folders within the selected folder.
 
-[[images/en/Subjects/ei-export-dialog-A.png|ei-export-dialog-A]]
+ [[images/en/Subjects/ei-export-dialog-A.png|ei-export-dialog-A]] 
 
 When the __Export__ button is selected, BDJ4 will process each song in
 the song list.  If the song does not exist in the export database, the
@@ -37,7 +37,7 @@ __Import&nbsp;/&nbsp;Import&nbsp;from&nbsp;BDJ4__ menu item. The dialog
 will prompt for a folder.  The selected folder must have been created
 by a prior __Export&nbsp;for&nbsp;BDJ4__.
 
-[[images/en/Subjects/ei-import-dialog-A.png|ei-import-dialog-A]]
+ [[images/en/Subjects/ei-import-dialog-A.png|ei-import-dialog-A]] 
 
 Select the song list to import.  The
 _New&nbsp;Song&nbsp;List&nbsp;Name_ will be pre-filled with the

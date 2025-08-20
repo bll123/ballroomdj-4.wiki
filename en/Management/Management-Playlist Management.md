@@ -23,7 +23,7 @@ __Stop&nbsp;After__ count, __Gap__ and __Play&nbsp;Announcements__
 playlist controls are available for song lists, seuqences and
 automatic playlists.
 
-[[images/en/Management/plmgmt-controls-B.png|plmgmt-controls]]
+ [[images/en/Management/plmgmt-controls-B.png|plmgmt-controls]] 
 
 __Maximum&nbsp;Play&nbsp;Time__ sets the maximum duration of a song for
 this playlist.  The maximum play time set here will override the
@@ -54,7 +54,7 @@ to sequences and automatic playlists.
 The song selection filters are only displayed for automatic and sequenced
 playlists.  The filters limit which songs can be played.
 
-[[images/en/Management/plmgmt-ss-B.png|plmgmt-ss]]
+ [[images/en/Management/plmgmt-ss-B.png|plmgmt-ss]] 
 
 __Dance&nbsp;Rating__ sets the minimum rating for a song to be chosen.
 Any song with a rating equal to __or better__ than the dance rating set
@@ -119,11 +119,11 @@ playlist maximum play time setting.
 To change a setting, select the dance, then click on the field to be
 changed.
 
-[[images/en/Management/plmgmt-dance-controls-D.png|plmgmt-dance-controls]]
+ [[images/en/Management/plmgmt-dance-controls-D.png|plmgmt-dance-controls]] 
 
 ##### Podcast Controls
 
-[[images/en/Management/plmgmt-podcast-controls-B.png|plmgmt-podcast-controls]]
+ [[images/en/Management/plmgmt-podcast-controls-B.png|plmgmt-podcast-controls]] 
 
 __URL__ is the URL of the podcast.
 
@@ -137,7 +137,7 @@ from the podcast song list.
 
 ##### Naming the Playlist
 
-[[images/en/Management/plmgmt-name-entry-B.png|plmgmt-name-entry]]
+ [[images/en/Management/plmgmt-name-entry-B.png|plmgmt-name-entry]] 
 
 At the top of the window, there is an entry box with the playlist
 name.  This defaults to _New&nbsp;Playlist_.  Click in the entry
@@ -157,7 +157,7 @@ then enter the new name of the automatic playlist.
 
 ##### Edit Menu
 
-[[images/en/Management/plmgmt-edit-menu-B.png|plmgmt-edit-menu]]
+ [[images/en/Management/plmgmt-edit-menu-B.png|plmgmt-edit-menu]] 
 
 __Edit&nbsp;/&nbsp;Load__ will open a dialog to select an existing
 playlist.  Select a playlist and select the __Select__ button to load

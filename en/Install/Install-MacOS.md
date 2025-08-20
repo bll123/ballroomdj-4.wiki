@@ -89,13 +89,13 @@ After you have selected the installation folder, select the
 __Install__ or __Upgrade__ button and wait for the
 __Installation&nbsp;Completed__ message.
 
-[[images/en/Install/MacOS-Installer-D.png|BallroomDJ 4 Installer on MacOS]]
+ [[images/en/Install/MacOS-Installer-D.png|BallroomDJ 4 Installer on MacOS]] 
 
 If VLC is not already installed on your computer, the installation
 process will download and start the VLC installation.  Drag the VLC.app
 icon to the Applications Folder icon.
 
-[[images/en/Install/MacOS-Install-VLC.png|VLC Installation on MacOS]]
+ [[images/en/Install/MacOS-Install-VLC.png|VLC Installation on MacOS]] 
 
 ##### Getting Help
 

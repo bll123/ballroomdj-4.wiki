@@ -45,7 +45,7 @@ will be played.
 
 <!-- this images is also used in Subjects/BPM-MPM -->
 
-[[images/en/Subjects/ann-edit-dance-D.png|ann-edit-dance]]
+ [[images/en/Subjects/ann-edit-dance-D.png|ann-edit-dance]] 
 
 ##### Playing Announcements
 
@@ -69,14 +69,14 @@ associated with the song added to the queue).
 In __Configure&nbsp;/&nbsp;Music&nbsp;Queues__, turn on the
 __Play&nbsp;Announcements__ switch.
 
-[[images/en/Subjects/ann-mq-C.png|ann-mq]]
+ [[images/en/Subjects/ann-mq-C.png|ann-mq]] 
 
 ##### Configuring a Playlist to Play Announcements
 
 In __Manage&nbsp;/&nbsp;Playlist&nbsp;Management__, load the playlist to be
 configured, and turn on the __Play&nbsp;Announcements__ switch.
 
-[[images/en/Subjects/ann-playlist-B.png|ann-playlist]]
+ [[images/en/Subjects/ann-playlist-B.png|ann-playlist]] 
 
 [Wiki Home](Home)
 <br>_(Updated 2025-06-19 09:08:27; BDJ4 version 4.15.1)_
