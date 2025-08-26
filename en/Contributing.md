@@ -23,8 +23,11 @@ As of 2025-8-9, development needs are:
       Some attempt has been made for this. Progress is stopped at this time.
       This could be written using SwiftUI.
     * Ultimate&#43;&#43;
-    * QT
-    * imgui/cimgui
+    * Qt Widgets (dotherside?)
+    * Flutter
+    * Nuklear (no macos?, could still be useful)
+    * N-Curses ?  But internationalization will not work on windows.
+      https://yjlv.blogspot.com/2015/10/displaying-unicode-with-ncurses-in-c.html
 
 Development Team (as of 2024-11-15):
 
@@ -34,4 +37,4 @@ Testing, Quality&nbsp;Assurance, Documentation, Website&nbsp;Management,
 System&nbsp;Administration
 
 [Wiki Home](Home)
-<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_
+<br>_(Updated 2025-08-26 14:23:06; BDJ4 version 4.15.6)_

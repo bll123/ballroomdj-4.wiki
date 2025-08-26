@@ -10,6 +10,7 @@
     * Linux (Only OpenSUSE and Debian are packaged, other Linux distributions must be built from source)
       [Install / Installing on Linux](Install-Linux)
 * Free and open source software.
+* No elevated privileges are required for installing or running BDJ4.
 * Full unicode support, supports all languages.
     * Many translations are included, but most are machine translated and are of very poor quality.  Nederlands (Dutch) is in good shape, and Русский (Russian) is ok.
 * No limitation on the number of audio files.
@@ -134,4 +135,4 @@
   [Subjects / Profiles](Subjects-Profiles)
 
 [Wiki Home](Home)
-<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_
+<br>_(Updated 2025-08-26 14:23:06; BDJ4 version 4.15.6)_
