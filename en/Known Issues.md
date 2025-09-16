@@ -4,6 +4,11 @@
 
 ### Known Issues
 
+* General
+    * BDJ4 does not detect changes in connected storage devices.  If you want
+      to play music from an USB or external drive, you must start BDJ4
+      after the device is connected.
+    * BDJ4 does not detect changes in connected audio devices.
 * MacOS
     * 2025-8-16 Configuration: The font selection button crashes the
       application. This is not a problem on my end, I will post a
@@ -14,6 +19,8 @@
 * Windows
     * The marquee position is not saved when it is iconified (close
       the window instead).
+    * 2025-9 The player interface "Windows Media Player" currently does not
+      support setting the audio sink.
 * Linux
     * If a non-default audio sink is configured, and the system default
       audio sink is changed, the audio will switch to the new
@@ -21,6 +28,8 @@
       sink when a new song starts playing.
     * The dock icon does not display on the GNOME desktop
       (e.g. Ubuntu 2204 and later).
+    * There is an intermittent crash in the podcast updater in the ICU
+      library (Debian 12).  An issue with ICU version 72 library.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_
+<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_

@@ -7,13 +7,12 @@ As of 2023-1-23:
 At this time the supported platforms for BallroomDJ 4 will be:
 
 * 64-bit Windows 10, 11
-* MacOS: Big Sur, Monterey, Ventura, Sonoma, Sequoia
+* MacOS: Big Sur, Monterey, Ventura, Sonoma, Sequoia, Tahoe
 * 64-bit Linux
 
 __Features that will NOT be implemented in BallroomDJ&nbsp;4:__
 
 * Synchronization between computers.
-* Client/Server mode.
 * Image display.
 * Playlist: Marquee message.
 * Player: Marquee message.
@@ -114,4 +113,4 @@ is turned on).
 (1) No one actually asked this, but I thought you might like to know.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-08-20 05:45:34; BDJ4 version 4.15.5)_
+<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
