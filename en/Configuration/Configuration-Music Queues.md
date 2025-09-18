@@ -32,7 +32,7 @@ __Gap Between Songs__: The amount of time to wait before playing the next song.
 ([Playlist&nbsp;Management](Management-Playlist%20Management)).
 
 __Cross Fade Time__: Use a cross fade when starting the next song.
-Cross fade is only available when using the _Windows Media Player_
+<br>Cross fade is only available when using the _Windows Media Player_
 player interface.
 
 __Maximum Play Time__: The maximum duration a song will play.  This is
@@ -62,7 +62,7 @@ __Show Extra Queue Buttons__: Show the __Queue&nbsp;Dance__ and
 __Queue&nbsp;5__ buttons.  These buttons are usually used for
 practice and teaching.
 
- [[/images/en/Configuration/MusicQueues-D.png|music-queues]] 
+ [[/images/en/Configuration/MusicQueues-E.png|music-queues]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-09-18 03:40:53; BDJ4 version 4.16.0)_
