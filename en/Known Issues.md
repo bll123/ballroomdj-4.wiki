@@ -19,8 +19,6 @@
 * Windows
     * The marquee position is not saved when it is iconified (close
       the window instead).
-    * 2025-9 The player interface "Windows Media Player" currently does not
-      support setting the audio sink.
 * Linux
     * If a non-default audio sink is configured, and the system default
       audio sink is changed, the audio will switch to the new
@@ -32,4 +30,4 @@
       library (Debian 12).  An issue with ICU version 72 library.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-09-23 15:51:58; BDJ4 version 4.17.0)_

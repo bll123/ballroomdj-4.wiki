@@ -47,23 +47,12 @@ the entire BDJ4 folder.
 
 #### Internet Connection
 
-An internet connection is required the first time BallroomDJ&nbsp;4 is
-installed.  There are requisite packages (VLC) that
-need to be installed from the internet.
+BDJ4 versions prior to 4.16.1 require an internet connection
+the first time BallroomDJ&nbsp;4 is installed. The VLC package
+will be installed via the internet.
 
-If VLC is already installed, no internet connection is required.
-
-#### VLC Version
-
-At this time, VLC version 4 (which has not been released as of
-2025-9), is broken. BDJ4 will not work correctly with VLC
-version&nbsp;4. BDJ4 will install VLC version 3.0.21.
-
-If VLC version 4 is already installed, the VLC installation will not
-be overwritten.  [Contact](Getting%20Help) the BDJ4 developers if
-you have this situation.  Your choices are to install both VLC
-version&nbsp;4 and version&nbsp;3, only use VLC version&nbsp;3, or use
-the Windows&nbsp;Media&nbsp;Player interface.
+If VLC is already installed, and for version 4.16.1 and later, no
+internet connection is required.
 
 #### Install BallroomDJ 4
 
@@ -98,6 +87,11 @@ __Install__ or __Upgrade__ button and wait for the
 __Installation&nbsp;Completed__ message.
 
  [[/images/en/Install/Windows-Installer-D.png|BallroomDJ 4 Installer on Windows]] 
+
+#### VLC Installation: For BDJ4 prior to version 4.16.1
+
+If you are doing a new install of BDJ4 with version 4.16.1 or later,
+skip this section.
 
 If the VLC application is not installed, the VLC installer will be
 downloaded and started for you.  In the Windows __User Account
@@ -136,4 +130,4 @@ BDJ4, use one of the methods in
 [Setting up Windows for DJ Work](Install-Setting%20Up%20Windows)
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-09-23 15:51:58; BDJ4 version 4.17.0)_

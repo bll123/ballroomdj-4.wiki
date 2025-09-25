@@ -8,10 +8,8 @@ The __Player__ and __Audio__ settings usually do not change.
 
 __Player__: Selects the player interface.
 <br>Linux support _Integrated&nbsp;VLC_, _GStreamer_ and _MPRIS_.
-Windows supports _Integrated&nbsp;VLC_ and
-_Windows&nbsp;Media&nbsp;Player_.  As of 2025-9, the
-_Windows&nbsp;Media&nbsp;Player_ interface does not support audio
-output (see below) selection.
+<br>Windows supports _Integrated&nbsp;VLC_ and
+_Windows&nbsp;Media&nbsp;Player_.
 
 __Player Arguments__: Specifies any additional arguments to pass to the
 player interface.
@@ -51,4 +49,4 @@ _ISO_ format is _Day-of-the-week YYYY-MM-DD HH:MM_.
  [[/images/en/Configuration/Player-Speed-Reset-B.png|player-speed-reset]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-18 03:40:53; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-09-23 15:51:58; BDJ4 version 4.17.0)_
