@@ -15,9 +15,6 @@ As of 2025-8-9, development needs are:
 * Volume Interface
     * Windows - Needs to be modernized and updated
 * Player Interface
-    * Windows Native
-      in progress
-      also: https://learn.microsoft.com/en-us/windows/uwp/audio-video-camera/audio-graphs
     * Spotify
       I will not be working on this, other than providing guidance to
       whoever takes this on.
@@ -41,4 +38,4 @@ Testing, Quality&nbsp;Assurance, Documentation, Website&nbsp;Management,
 System&nbsp;Administration
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-09-27 11:37:58; BDJ4 version 4.17.1)_
