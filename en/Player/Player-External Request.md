@@ -38,4 +38,4 @@ Select the __Queue__ button to queue the song.
  [[/images/en/Player/ext-req-E.png|ext-req]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

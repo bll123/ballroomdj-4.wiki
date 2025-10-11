@@ -73,4 +73,4 @@ be available to be able to play the imported songs.
  [[/images/en/Subjects/aud-client-imp-pl-A.png|aud-client-imp-pl]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

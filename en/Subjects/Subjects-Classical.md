@@ -107,4 +107,4 @@ want to use.  To add a new organization path, the data/orgopt.txt file must
 be edited.  [Contact](Getting%20Help) the development team for help.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

@@ -44,4 +44,4 @@ configured correctly.  The server must be accessible.
  [[/images/en/Configuration/AudioSources-B.png|audiosources]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

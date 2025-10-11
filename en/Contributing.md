@@ -17,6 +17,9 @@ As of 2025-8-9, development needs are:
       I will not be working on this, other than providing guidance to
       whoever takes this on.
 * User Interface:
+    * Mobile: Android / iOS
+      This would be a major task.
+      A completely new UI/UX would need to be designed for the small screen.
     * Windows Native UI (winrt preferred)
     * MacOS Native UI
       Some attempt has been made for this. Progress is stopped at this time.
@@ -35,4 +38,4 @@ Testing, Quality&nbsp;Assurance, Documentation, Website&nbsp;Management,
 System&nbsp;Administration
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-29 10:00:01; BDJ4 version 4.17.1)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

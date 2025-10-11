@@ -92,6 +92,13 @@ sudo port install autossh di rlwrap                   -- for bll
 <br>sudo port uninstall gtk3
 <br>sudo port install gtk3-devel
 
+##### Clearing the icon cache
+
+sudo rm -rfv /Library/Caches/com.apple.iconservices.store
+<br>sudo find /private/var/folders/ -name com.apple.dock.iconcache -or -name com.apple.iconservices | sudo xargs rm -rfv
+<br>killall Dock
+<br>killall Finder
+
 ##### Personal crontab
 
 @reboot rm -f $HOME/local/tmp/*
@@ -188,4 +195,4 @@ packed.  This may be re-worked if tracking the previous item works.
 
 [Developer Notes](Development-Developer%20Notes)
 <br>[Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

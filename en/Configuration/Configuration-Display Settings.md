@@ -46,4 +46,4 @@ Information on each display item can be found here:
  [[/images/en/Configuration/DisplaySettings-H.png|display-settings]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-16 10:35:15; BDJ4 version 4.16.0)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_

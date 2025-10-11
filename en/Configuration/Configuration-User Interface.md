@@ -32,4 +32,4 @@ __Song Mark Color__: The color used to mark songs in the song list.
  [[/images/en/Configuration/UI-E.png|user-interface]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-09-29 10:00:01; BDJ4 version 4.17.1)_
+<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
