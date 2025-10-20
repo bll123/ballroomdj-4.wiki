@@ -9,7 +9,6 @@
   curl | https://curl.se/
   ffmpeg | https://ffmpeg.org/download.html#build-windows
   &nbsp; | https://github.com/GyanD/codexffmpeg/releases
-  libressl | https://www.libressl.org/
   mongoose | https://github.com/cesanta/mongoose
   &nbsp; |
   libogg | https://xiph.org
@@ -18,7 +17,8 @@
   opusfile | https://xiph.org
   flac | https://xiph.org
   id3tag | https://github.com/audacity/libid3tag
+  acrcloud | https://github.com/acrcloud/acrcloud_extr_tools
 
 [Developer Notes](Development-Developer%20Notes)
 <br>[Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-10-20 13:10:29; BDJ4 version 4.17.3)_

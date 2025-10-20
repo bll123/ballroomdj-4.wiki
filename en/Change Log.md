@@ -4,8 +4,22 @@
 
 <!--
 
-**4.17.2 2025-10-11**
+**4.17.3 2025-10-20**
+
 -->
+
+**4.17.3 2025-10-20**
+
+* Bug Fixes:
+    * Fix WMA audio file processing (windows: introduced in 4.15.5).
+    * Mobile Remote Control: Fix broken processing.
+    * Mobile Remote Control: Fix javascript and javascript creation.
+    * Playlist Management: Fix changes not being saved in certain circumstances.
+* Internal:
+    * Fix build when VLC is not available.
+    * ffmpeg: update to version 8.x (windows).
+    * libogg: update to version 1.3.6 (windows).
+    * mongoose: update to version 7.19.
 
 **4.17.2 2025-10-11**
 
@@ -1321,4 +1335,4 @@
     * code cleanup.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-10-20 13:10:29; BDJ4 version 4.17.3)_

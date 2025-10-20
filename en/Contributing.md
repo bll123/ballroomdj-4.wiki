@@ -10,10 +10,16 @@ As of 2025-8-9, development needs are:
     * Spotify
       I will not be working on this, other than providing guidance to
       whoever takes this on.
+    * Apple Music
+      I will not be working on this, other than providing guidance to
+      whoever takes this on.
 * Volume Interface
     * Windows - Needs to be modernized and updated
 * Player Interface
     * Spotify
+      I will not be working on this, other than providing guidance to
+      whoever takes this on.
+    * Apple Music
       I will not be working on this, other than providing guidance to
       whoever takes this on.
 * User Interface:
@@ -38,4 +44,4 @@ Testing, Quality&nbsp;Assurance, Documentation, Website&nbsp;Management,
 System&nbsp;Administration
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-10-20 13:10:29; BDJ4 version 4.17.3)_
