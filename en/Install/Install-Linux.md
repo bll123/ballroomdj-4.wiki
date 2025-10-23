@@ -32,10 +32,8 @@ If you need help building from source,
       The dock does not display the BDJ4 icon (Ubuntu 22.04, recent Fedora)
       But it does work in Ubuntu 20.04.
     * Mate (2025-8-8)
-    * XFCE (2025-8-8)
-* Desktop Environments that have not been tested.
-    * KDE/Plasma
-    The linux player start and stop scripts do not support KDE (turns off screensaver, notifications).
+    * XFCE (2025-10-22)
+    * KDE/Plasma (2025-10-22)
 
 If you have a distribution or desktop environment that you want
 supported, please [let me know](Getting%20Help).
@@ -140,4 +138,4 @@ Visit the
 wiki page.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-10-23 09:13:03; BDJ4 version 4.17.3.1)_

@@ -4,9 +4,19 @@
 
 <!--
 
-**4.17.3 2025-10-20**
+**4.17.3.1 2025-10-23**
 
 -->
+
+**4.17.3.1 2025-10-23**
+
+* Bug Fixes:
+    * Linux: Improve shortcut installer.
+    * Linux: KDE: Set presentation mode on during playback.
+    * Linux: XFCE: Fix set of presentation mode.
+* Internal:
+    * Fix some minor build issues.
+    * Code cleanup (minor).
 
 **4.17.3 2025-10-20**
 
@@ -1335,4 +1345,4 @@
     * code cleanup.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-20 13:10:29; BDJ4 version 4.17.3)_
+<br>_(Updated 2025-10-23 09:13:03; BDJ4 version 4.17.3.1)_
