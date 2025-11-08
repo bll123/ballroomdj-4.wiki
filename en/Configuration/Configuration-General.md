@@ -3,6 +3,16 @@
 <span id="blurb" style="color:#4559bf;">_The general tab provide settings that
 affect the entire BDJ4 application._</span>
 
+### Configuration
+
+In the configuration window, if the left side topic list does not fit
+within the window due to screen size or if the configuration window was
+shrunk in size, arrows will appear at the top and bottom of the topic
+list, allowing selection of the topic.
+
+Not all topics may appear in the window, and the selection arrows must
+be used to view all topics.
+
 ### Configure : General
 
 __Music Folder__: The main music folder where the music is found.
@@ -49,7 +59,7 @@ audio identification process within BDJ4.  If you use the audio
 identification process and have registered an ACRCloud account, copy and
 paste the appropriate information into the configuration.
 
- [[/images/en/Configuration/General-L.png|General]] 
+ [[/images/en/Configuration/General-M.png|General]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

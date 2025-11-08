@@ -5,6 +5,9 @@ and BDJ4 servers._</span>
 
 ### Configure : Audio Sources
 
+The topic list may need to be scrolled down to view this configuration
+topic.
+
 Audio sources configures access to remote audio servers and to set up
 a BDJ4 audio server.  At this time (2025-6-13), BDJ4 servers,
 BDJ4 clients and Podcast clients are supported.
@@ -41,7 +44,7 @@ __Check Connection__:  Once a client is configured, use the
 __Check&nbsp;Connection__ button to verify that the client is
 configured correctly.  The server must be accessible.
 
- [[/images/en/Configuration/AudioSources-B.png|audiosources]] 
+ [[/images/en/Configuration/AudioSources-C.png|audiosources]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

@@ -15,15 +15,15 @@ The example below outlines one method for playing a mixer.
 
 For the mixer music queue, in
 __Configure&nbsp;/&nbsp;Music&nbsp;Queues__, use the selector to
-choose a new music queue.  Change the name of the music queue to
-_Mixer_.  Change the __Active__ selection to on. Set the
+choose a new music queue.  Set __Queue&nbsp;Name__ to _Mixer_.  Turn
+the __Active__ and __Display__ selections on. Set the
 __Gap&nbsp;Between&nbsp;Songs__ to 0.0, and use a fast fade-out time.
 Also make sure __Play&nbsp;Announcements__ is off.  For this example
 the __Maximum&nbsp;Play&nbsp;Time__ is set to 1:30 minutes.
 
 Close the configuration window to save the configuration changes.
 
- [[/images/en/HowTo/mixer-conf-musicq-E.png|mixer-conf-musicq]] 
+ [[/images/en/HowTo/mixer-conf-musicq-F.png|mixer-conf-musicq]] 
 
 #### Turn on the Extra Queues
 
@@ -81,4 +81,4 @@ playback will automatically switch back to the main music queue, and
 playback will continue from the main music queue.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

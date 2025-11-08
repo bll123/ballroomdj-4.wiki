@@ -5,6 +5,9 @@ upcoming songs on a mobile device._</span>
 
 ### Configure : Mobile Marquee
 
+The topic list may need to be scrolled down to view this configuration
+topic.
+
 The mobile marquee is a web page that displays the upcoming songs on a
 mobile phone or tablet.
 
@@ -45,9 +48,9 @@ QR code can be copied from the browser and embedded in a document to
 be printed out so that the dancers can scan the QR Code. (The link
 will show your computer's name, not what is shown in the example).
 
- [[/images/en/Configuration/MobileMarquee-I.png|mobile-marquee]] 
+ [[/images/en/Configuration/MobileMarquee-J.png|mobile-marquee]] 
 
  [[/images/en/Configuration/MobileMarquee-Screen1-B.jpg|mm-screen-1]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

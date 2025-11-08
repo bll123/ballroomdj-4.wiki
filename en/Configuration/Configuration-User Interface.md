@@ -29,7 +29,7 @@ __Error Color__: The color used for error messages.
 
 __Song Mark Color__: The color used to mark songs in the song list.
 
- [[/images/en/Configuration/UI-E.png|user-interface]] 
+ [[/images/en/Configuration/UI-F.png|user-interface]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

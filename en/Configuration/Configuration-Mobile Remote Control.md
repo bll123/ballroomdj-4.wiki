@@ -5,6 +5,9 @@ control BDJ4 from your mobile device._</span>
 
 ### Configure : Mobile Remote Control
 
+The topic list may need to be scrolled down to view this configuration
+topic.
+
 Mobile Remote Control is a web page that can be used to control BDJ4
 over the Wi&#8209;Fi network.  Access the web page via your mobile phone or
 tablet.  The computer running BDJ4 must be connected to a Wi&#8209;Fi
@@ -30,10 +33,10 @@ __QR Code__: Select the link to display a QR code in your browser. The
 QR code can be scanned with your mobile phone or tablet. (The link
 will show your computer's name, not what is shown in the example).
 
- [[/images/en/Configuration/MobileRemoteControl-H.png|mobile-remote-control]] 
+ [[/images/en/Configuration/MobileRemoteControl-I.png|mobile-remote-control]] 
 
  [[/images/en/Configuration/MobileRemoteControl-Screen1-B.jpg|mrc-screen-1]] 
  [[/images/en/Configuration/MobileRemoteControl-Screen2-B.jpg|mrc-screen-2]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

@@ -1,7 +1,7 @@
 [Wiki Home](Home)
 
 <span id="blurb" style="color:#4559bf;">_A BDJ4 audio server is used to
-enable playing songs from a remote location._</span>
+enable playing songs using BDJ4 on another computer._</span>
 
 
 
@@ -36,7 +36,7 @@ an outside server.
 Be sure to set the __User__ and __Password__ to your desired user and
 password combinations.
 
- [[/images/en/Subjects/aud-src-conf-A.png|aud-src-conf]] 
+ [[/images/en/Subjects/aud-srv-conf-B.png|aud-srv-conf]] 
 
 References:
 <br>[Configuration / Audio Sources](Configuration-Audio%20Sources)
@@ -53,4 +53,4 @@ to set up a client connection to a server.  Note that the client and
 server cannot be configured on the same machine.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

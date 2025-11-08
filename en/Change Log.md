@@ -4,7 +4,12 @@
 
 <!--
 
-**4.17.3.3 2025-11-3**
+**4.17.3.4 2025-11---**
+
+* Bug Fixes:
+    * Configuration: Improve notebook arrow colors.
+* Changes:
+    * Configuration: Add scrollbars so that the window may be shrunk.
 
 -->
 
@@ -1359,4 +1364,4 @@
     * code cleanup.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-03 13:34:39; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

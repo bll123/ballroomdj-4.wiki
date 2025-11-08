@@ -33,7 +33,7 @@ __Fields to Import__: Select which fields to import when the
 [Update&nbsp;from&nbsp;iTunes](Management-Update%20Database)
 function is used.
 
- [[/images/en/Configuration/iTunes-E.png|iTunes]] 
+ [[/images/en/Configuration/iTunes-F.png|iTunes]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

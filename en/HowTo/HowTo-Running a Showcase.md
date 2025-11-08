@@ -18,8 +18,8 @@ length.
 
 For the showcase music queue, in
 __Configure&nbsp;/&nbsp;Music&nbsp;Queues__, use the selector to
-choose a new music queue.  Set the name of the music queue to
-_Showcase_. Change the __Active__ selection to on. Set the
+choose a new music queue.  Set __Queue&nbsp;Name__ to _Showcase_. Turn
+the __Active__ and __Display__ selections on. Set the
 __Gap&nbsp;Between&nbsp;Songs__ to 0.0, and
 __Fade&nbsp;Out&nbsp;Time__ to 0.0. Make sure
 __Play&nbsp;Announcements__ is off.  Turn
@@ -28,7 +28,7 @@ is set to 6:00 minutes to allow the entire song to play.
 
 Close the configuration window to save the configuration changes.
 
- [[/images/en/HowTo/showcase-conf-musicq-B.png|showcase-conf-musicq]] 
+ [[/images/en/HowTo/showcase-conf-musicq-C.png|showcase-conf-musicq]] 
 
 #### Running the Showcase
 
@@ -86,4 +86,4 @@ ready to be played.  The Tango will be ready to play, and the Waltz
 will be put back into the music queue.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_

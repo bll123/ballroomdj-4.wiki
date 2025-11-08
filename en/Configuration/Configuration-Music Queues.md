@@ -64,7 +64,7 @@ __Show Extra Queue Buttons__: Show the __Queue&nbsp;Dance__ and
 __Queue&nbsp;5__ buttons.  These buttons are usually used for
 practice and teaching.
 
- [[/images/en/Configuration/MusicQueues-E.png|music-queues]] 
+ [[/images/en/Configuration/MusicQueues-F.png|music-queues]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
