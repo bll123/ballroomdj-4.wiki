@@ -11,6 +11,7 @@
 <br>[Getting Help](Getting%20Help)
 <br>[Submitting Bug Reports](Submitting%20Bugs)
 <br>[Differences between BallroomDJ 3 and BallroomDJ 4](Differences)
+<br>[Data Privacy](Data%20Privacy)
 
 
 
@@ -138,4 +139,4 @@
 
 <small>[Developer Notes](Development-Developer%20Notes)</small>
 
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-10 14:09:30; BDJ4 version 4.17.4)_
