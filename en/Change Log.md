@@ -4,9 +4,19 @@
 
 <!--
 
-**4.17.4 2025-11-10**
+**4.17.5 2025-12---**
 
 -->
+
+**4.17.5 2025-11-24**
+
+* Bug Fixes:
+    * Fix website processing of support files and mobile marquee (internet).
+    * Linux: Fix startup script (introduced in 4.17.3.1).
+    * Linux: Support: Process core.pid naming convention.
+* Changes:
+    * MacOS: Support 'pkgsrc' package management system.
+    * MacOS: Support 'homebrew' package management system on Apple Silicon.
 
 **4.17.4 2025-11-10**
 
@@ -1368,4 +1378,4 @@
     * code cleanup.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-10 14:09:30; BDJ4 version 4.17.4)_
+<br>_(Updated 2025-11-24 13:59:21; BDJ4 version 4.17.5)_

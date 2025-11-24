@@ -4,7 +4,9 @@
   package | url
   ------- | ---
   check | https://libcheck.github.io/check/<br>
-  https://github.com/libcheck/check/releases
+https://github.com/libcheck/check/releases
+<br>
+This can be replaced if something better is found.
   chromaprint | https://acoustid.org/chromaprint
   curl | https://curl.se/
   ffmpeg | https://ffmpeg.org/download.html#build-windows
@@ -21,4 +23,4 @@
 
 [Developer Notes](Development-Developer%20Notes)
 <br>[Wiki Home](Home)
-<br>_(Updated 2025-11-03 13:34:39; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-11-24 13:59:21; BDJ4 version 4.17.5)_

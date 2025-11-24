@@ -9,6 +9,9 @@ Sonoma, Sequoia, Tahoe.
 <br>If you want an earlier version supported, please
 [let&nbsp;me&nbsp;know](Getting%20Help)
 
+Supported package managers as of 2025-11:
+<br>MacPorts, pkgsrc, homebrew (applesilicon)
+
 #### Updating BallroomDJ 4 : Make a Backup
 
 Be sure to exit BallroomDJ&nbsp;4 before creating a backup or updating the
@@ -36,9 +39,26 @@ If a pre-install script before version 18 was run, you must re-run
 this script.
 
 This step only needs to be run once, not for every installation or
-update.  An internet connection is required to run this script.
+update.  An internet connection is required to run this script. You
+may want to re-run the pre-install script once a year when you update.
 
-Download the macos-pre-install-macports-v23.sh script from sourceforge.
+As of 2025-11-24, the MacPorts package management system has a crash
+when the font selection button is used.
+
+If BDJ4 is already installed on your MacOS system, you are using the
+MacPorts package management system.
+
+__MacPorts__ package management system:
+<br>
+Download the macos-pre-install-macports-v24.sh script.
+
+If you wish to use the __pkgsrc__ package management system,
+<br>
+Download the macos-pre-install-pkgsrc-v24.sh script.
+
+If you wish to use the __homebrew__ package management system,
+<br>
+Download the macos-pre-install-homebrew-v24.sh script.
 
 [BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
 
@@ -47,8 +67,20 @@ script using the following command. This may take a very long time to
 finish. You may be required to enter your administrative password more
 than once during the installation process.
 
+If you are using the _MacPorts_ package management system, use:
+
     cd Downloads
-    bash macos-pre-install-macports-v23.sh
+    bash macos-pre-install-macports-v24.sh
+
+If you are using the _pkgsrc_ package management system, use:
+
+    cd Downloads
+    bash macos-pre-install-pkgsrc-v24.sh
+
+If you are using the _homebrew_ package management system, use:
+
+    cd Downloads
+    bash macos-pre-install-homebrew-v24.sh
 
 This script performs the following actions:
 
@@ -59,11 +91,15 @@ Note that this process can be very slow for new releases of MacOS.
 #### Install BallroomDJ 4
 
 Download the MacOS installer from sourceforge.
+
 Be sure to select the correct architecture (Intel or Apple Silicon).
+
+Be sure to select the correct package manager (macports, pkgsrc or
+homebrew).
 
 [BDJ4 files on SourceForge](https://sourceforge.net/projects/ballroomdj4/files/)
 
-Also download the macos-run-install-v4.sh script from sourceforge.
+Also download the macos-run-install-v5.sh script from sourceforge.
 This script will set up and open the downloaded install package.
 
 Make sure to exit BDJ4 if it is already started.
@@ -72,7 +108,7 @@ Open a terminal (Finder / Go / Utilities / Terminal) and run
 this script using the following command:
 
     cd Downloads
-    bash macos-run-install-v4.sh
+    bash macos-run-install-v5.sh
 
 Choose the folder in which to install BallroomDJ&nbsp;4.  The
 $HOME/Applications/BDJ4.app folder will be pre-selected for you.
@@ -110,5 +146,29 @@ Visit the
 [Getting&nbsp;Started&nbsp;with&nbsp;BDJ4](Install-Getting%20Started)
 wiki page.
 
+#### Notes on MacOS Package Managers
+
+The following package managers are available for MacOS:
+MacPorts, pkgsrc and Homebrew.
+
+MacPorts is very reliable, though sometimes slow, as not all packages
+have pre-built binaries (especially on newer releases of MacOS).
+MacPorts supports older versions of MacOS.  MacPorts packages may not
+be fully up to date.
+
+pkgsrc on MacOS is currently supported by a commercial company that has
+pre-built binary packages available.  If this company goes away, the
+ability to use pkgsrc is questionable, as MacOS is not well supported.
+
+Homebrew is very popular, as it installs pre-built binaries. Homebrew
+does not use elevated permissions (except during initial setup), and
+this setup creates a security hole. Homebrew does not support older
+MacOS versions.
+
+On Intel MacOS, Homebrew refuses to make certain libraries available
+for easy use.  This would make building BDJ4 extremely difficult, and
+also make a pre-built BDJ4 virtually impossible to run, as users may
+have different versions of these required libraries.
+
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-11-24 13:59:21; BDJ4 version 4.17.5)_
