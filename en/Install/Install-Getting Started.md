@@ -34,7 +34,7 @@ The first step is to configure the location of your music folder.
 In the configuration window, the __General__ section will be displayed.
 In the __General__ section, the first item is the __Music&nbsp;Folder__.
 
- [[/images/en/Install/gs-config-folder-C.png|Configure / General / Music Folder]] 
+ [[/images/en/Install/gs-config-folder-D.png|Configure / General / Music Folder]] 
 
 Use the directory chooser button with the folder icon on the far right
 to choose the location of your music folder.
@@ -54,7 +54,9 @@ audio file tags.
 In the configuration window, select the __Organization__ section from
 the list on the left side of the window.
 
- [[/images/en/Install/gs-config-org-C.png|gs-config-org]] 
+<!-- appears in configuration/organization also -->
+
+ [[/images/en/Configuration/Organization-H.png|gs-config-org]] 
 
 In the _Organization_ section, the default organization is
 _Dance/Title_.  This is a common organization method that many people
@@ -97,7 +99,7 @@ Close the configuration window.
 
 <!-- appears in configuration/edit dances.txt also -->
 
- [[/images/en/Configuration/EditDances-H.png|edit-dances]] 
+ [[/images/en/Configuration/EditDances-J.png|edit-dances]] 
 
 #### Creating the database for the first time
 
@@ -189,4 +191,4 @@ BDJ4, use one of the methods in
 [Getting&nbsp;Help](Getting%20Help).
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

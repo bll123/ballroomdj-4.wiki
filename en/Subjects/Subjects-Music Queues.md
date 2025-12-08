@@ -41,7 +41,7 @@ be displayed.
 The music queues are configured in
 __Configure&nbsp;/&nbsp;Music&nbsp;Queues__.
 
- [[/images/en/Subjects/musicq-conf-D.png|musicq-conf]] 
+ [[/images/en/Subjects/musicq-conf-E.png|musicq-conf]] 
 
 If the __Active__ switch is off, the music queue inherits its
 configuration from the main music queue.  There is no need to copy the
@@ -98,7 +98,7 @@ The __Play&nbsp;When&nbsp;Queued__ and
 __Show&nbsp;Extra&nbsp;Queue&nbsp;Buttons__ switches are turned on.
 __Pause&nbsp;Each&nbsp;Song__ and __Play&nbsp;Announcements__ are off.
 
- [[/images/en/Subjects/musicq-conf-teach-D.png|musicq-conf-teach]] 
+ [[/images/en/Subjects/musicq-conf-teach-E.png|musicq-conf-teach]] 
 
 As the queue dance buttons will be active, it is easy to quickly
 select a dance using the _Queue&nbsp;Dance_ button (or five dances
@@ -157,4 +157,4 @@ queue, and the queue was empty.
 <br>[Subjects / Running a Showcase](HowTo-Running%20a%20Showcase)
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

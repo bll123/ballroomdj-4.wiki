@@ -47,7 +47,7 @@ proper default when MPM is selected in the
 
 <!-- appears in install/getting started.txt also -->
 
- [[/images/en/Configuration/EditDances-I.png|edit-dances]] 
+ [[/images/en/Configuration/EditDances-J.png|edit-dances]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

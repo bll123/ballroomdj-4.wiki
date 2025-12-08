@@ -28,7 +28,7 @@ is set to 6:00 minutes to allow the entire song to play.
 
 Close the configuration window to save the configuration changes.
 
- [[/images/en/HowTo/showcase-conf-musicq-C.png|showcase-conf-musicq]] 
+ [[/images/en/HowTo/showcase-conf-musicq-D.png|showcase-conf-musicq]] 
 
 #### Running the Showcase
 
@@ -86,4 +86,4 @@ ready to be played.  The Tango will be ready to play, and the Waltz
 will be put back into the music queue.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

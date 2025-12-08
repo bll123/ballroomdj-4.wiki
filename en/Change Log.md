@@ -6,6 +6,11 @@
 
 **4.17.7 2025-12---**
 
+* Bug Fixes:
+    * Linux: Installer: more robust check for music directory.
+* Changes:
+    * User Interface: vertical notebook cleanup.
+
 -->
 
 **4.17.6 2025-12-4**
@@ -1392,4 +1397,4 @@
     * code cleanup.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-12-04 16:16:40; BDJ4 version 4.17.6)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

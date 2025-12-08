@@ -22,7 +22,7 @@ default.
 Additional filters that may be selected are _Genre_,
 _Dance&nbsp;Level_, _Status_, _Favorite_, and _Playable&nbsp;Status_.
 
- [[/images/en/Configuration/Dialogs-B.png|dialogs]] 
+ [[/images/en/Configuration/Dialogs-C.png|dialogs]] 
 
  [[/images/en/Configuration/FilterDisplay-Dialog-A.png|filter-dialog-default]] 
 
@@ -38,4 +38,4 @@ By default, all fields are displayed.  Select the fields that you want
 displayed.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

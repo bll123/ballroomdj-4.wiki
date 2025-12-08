@@ -36,7 +36,7 @@ __Information Color__: The color for the dance information display.
 
 __Upcoming Dance Color__: The color for the upcoming dances.
 
- [[/images/en/Configuration/Marquee-I.png|Marquee]] 
+ [[/images/en/Configuration/Marquee-J.png|Marquee]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

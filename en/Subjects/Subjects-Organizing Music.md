@@ -63,7 +63,7 @@ song data is changed, for example when using the
 The _Database&nbsp;Update&nbsp;/&nbsp;Reorganize_ function should be
 run once, as auto-organization will not rename existing audio files.
 
- [[/images/en/Subjects/org-music-conf-B.png|org-music-conf]] 
+ [[/images/en/Subjects/org-music-conf-C.png|org-music-conf]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:57:39; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

@@ -44,7 +44,7 @@ __Check Connection__:  Once a client is configured, use the
 __Check&nbsp;Connection__ button to verify that the client is
 configured correctly.  The server must be accessible.
 
- [[/images/en/Configuration/AudioSources-C.png|audiosources]] 
+ [[/images/en/Configuration/AudioSources-D.png|audiosources]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

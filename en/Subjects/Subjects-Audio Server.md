@@ -36,7 +36,7 @@ an outside server.
 Be sure to set the __User__ and __Password__ to your desired user and
 password combinations.
 
- [[/images/en/Subjects/aud-srv-conf-B.png|aud-srv-conf]] 
+ [[/images/en/Subjects/aud-srv-conf-C.png|aud-srv-conf]] 
 
 References:
 <br>[Configuration / Audio Sources](Configuration-Audio%20Sources)
@@ -53,4 +53,4 @@ to set up a client connection to a server.  Note that the client and
 server cannot be configured on the same machine.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

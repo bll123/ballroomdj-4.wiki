@@ -44,9 +44,9 @@ __Clock__: The format of the clock display.
 _Local_ format is the preferred format for the system locale.
 _ISO_ format is _Day-of-the-week YYYY-MM-DD HH:MM_.
 
- [[/images/en/Configuration/Player-K.png|player]] 
+ [[/images/en/Configuration/Player-L.png|player]] 
 
  [[/images/en/Configuration/Player-Speed-Reset-B.png|player-speed-reset]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

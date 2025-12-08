@@ -23,7 +23,7 @@ the __Maximum&nbsp;Play&nbsp;Time__ is set to 1:30 minutes.
 
 Close the configuration window to save the configuration changes.
 
- [[/images/en/HowTo/mixer-conf-musicq-F.png|mixer-conf-musicq]] 
+ [[/images/en/HowTo/mixer-conf-musicq-G.png|mixer-conf-musicq]] 
 
 #### Turn on the Extra Queues
 
@@ -81,4 +81,4 @@ playback will automatically switch back to the main music queue, and
 playback will continue from the main music queue.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

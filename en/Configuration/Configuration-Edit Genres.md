@@ -23,7 +23,7 @@ Use the up and down
 arrows&nbsp;( [[/images/DownButton-B.png|move-up]] )
 to change the order of the genres to match your preference.
 
- [[/images/en/Configuration/EditGenres-G.png|edit-genres]] 
+ [[/images/en/Configuration/EditGenres-H.png|edit-genres]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

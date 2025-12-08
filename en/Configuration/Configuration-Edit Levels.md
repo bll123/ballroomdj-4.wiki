@@ -31,7 +31,7 @@ Select the
 __Delete__&nbsp;( [[/images/DeleteButton-E.png|Delete]] )
 button to delete a level.
 
- [[/images/en/Configuration/EditLevels-G.png|edit-levels]] 
+ [[/images/en/Configuration/EditLevels-H.png|edit-levels]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

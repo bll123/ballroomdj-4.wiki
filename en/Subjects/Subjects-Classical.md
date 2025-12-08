@@ -22,7 +22,7 @@ The audio tags to be displayed in the music manager, the music queue,
 the song selection and the song editor can be set in
 [Configure&nbsp;/&nbsp;Display&nbsp;Settings](Configuration-Display%20Settings).
 
- [[/images/en/Subjects/cm-conf-dispset-B.png|cm-conf-dispset]] 
+ [[/images/en/Subjects/cm-conf-dispset-C.png|cm-conf-dispset]] 
 
 #### Classical Music Title
 
@@ -107,4 +107,4 @@ want to use.  To add a new organization path, the data/orgopt.txt file must
 be edited.  [Contact](Getting%20Help) the development team for help.
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

@@ -27,7 +27,9 @@ __Auto Organize__: When enabled, the audio files are renamed to match
 the organization path.
 <br>See: [Subjects / Organizing Music](Subjects-Organizing%20Music).
 
- [[/images/en/Configuration/Organization-G.png|Organization]] 
+<!-- appears in install/getting-started also -->
+
+ [[/images/en/Configuration/Organization-H.png|Organization]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

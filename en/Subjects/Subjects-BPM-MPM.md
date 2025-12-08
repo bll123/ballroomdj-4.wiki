@@ -30,7 +30,7 @@ In [Configure&nbsp;/&nbsp;General](Configuration-General), the
 __BPM__ setting can be set to _BPM_ or _MPM_. This affects the display
 of the BPM/MPM of the song and which label (BPM/MPM) is displayed.
 
- [[/images/en/Subjects/bpm-conf-general-A.png|bpm-conf-general]] 
+ [[/images/en/Subjects/bpm-conf-general-B.png|bpm-conf-general]] 
 
 For the examples below, MPM will be used.
 
@@ -111,4 +111,4 @@ song editor to save the changes.
 <br>[Management / Song Editor](Management-Song%20Editor)
 
 [Wiki Home](Home)
-<br>_(Updated 2025-10-11 10:08:15; BDJ4 version 4.17.2)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_

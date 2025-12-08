@@ -43,7 +43,7 @@ Information on each display item can be found here:
 <br>[Management&nbsp;/&nbsp;Song&nbsp;Editor](Management-Song%20Editor)
 
 
- [[/images/en/Configuration/DisplaySettings-I.png|display-settings]] 
+ [[/images/en/Configuration/DisplaySettings-J.png|display-settings]] 
 
 [Wiki Home](Home)
-<br>_(Updated 2025-11-08 08:59:21; BDJ4 version 4.17.3.3)_
+<br>_(Updated 2025-12-08 10:34:23; BDJ4 version 4.17.7)_
